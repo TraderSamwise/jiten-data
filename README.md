@@ -10,6 +10,15 @@ Pre-built dictionary assets for the Jiten app.
 - **[counter-readings.csv](counter-readings.csv)** — verified counter word readings for 264 Japanese counters × 11 numbers (1–10 + 何) = 2,904 readings. See methodology below.
 - **[noun-counter-mappings.csv](noun-counter-mappings.csv)** — maps 1,015 common Waller-set nouns to their appropriate counters (1,091 mappings across 88 counters). See methodology below.
 
+## License
+
+The datasets in this repository and the pre-built dictionary databases in
+[Releases](https://github.com/TraderSamwise/jiten-data/releases) are licensed under
+**[Creative Commons Attribution-ShareAlike 4.0](LICENSE)** (CC BY-SA 4.0), matching the
+ShareAlike terms of the upstream sources they derive from (JMdict / KANJIDIC via EDRDG,
+KanjiVG, WordNet, Waller/JPDB, and others). See
+**[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)** for full source attribution.
+
 ## Counter readings methodology
 
 264 counters were extracted from JMdict entries tagged with the "ctr" part-of-speech. For each counter, readings for numbers 1–10 and 何 were generated using phonological rules, then verified in two passes.
