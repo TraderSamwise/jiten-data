@@ -11,7 +11,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1120410,頁,ページ,page,10,十,十頁,じゅっページ,,generated,,じゅっページ
 1120410,頁,ページ,page,何,何,何頁,なんページ,,generated,,なんページ
 1175140,駅,えき,counter for railway stations and bus stations,1,一,一駅,いちえき,ひとえき,jmdict_mismatch,jmdict has: ひとえき; generated: いちえき; wago reading for 1,ひとえき
-1175140,駅,えき,counter for railway stations and bus stations,2,二,二駅,にえき,,generated,,にえき
+1175140,駅,えき,counter for railway stations and bus stations,2,二,二駅,にえき,,generated,Tofugu counter list,ふたえき
 1175140,駅,えき,counter for railway stations and bus stations,3,三,三駅,さんえき,,generated,,さんえき
 1175140,駅,えき,counter for railway stations and bus stations,4,四,四駅,よんえき,,generated,,よんえき
 1175140,駅,えき,counter for railway stations and bus stations,5,五,五駅,ごえき,,generated,,ごえき
@@ -76,8 +76,8 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1203020,階,かい,counter for storeys and floors of a building,9,九,九階,きゅうかい,,generated,,きゅうかい
 1203020,階,かい,counter for storeys and floors of a building,10,十,十階,じゅっかい,,generated,,じゅっかい
 1203020,階,かい,counter for storeys and floors of a building,何,何,何階,なんかい,なんがい/なんかい,jmdict_match,,なんかい
-1208920,株,かぶ,stock;share,1,一,一株,いっかぶ,,generated,,いっかぶ
-1208920,株,かぶ,stock;share,2,二,二株,にかぶ,,generated,,にかぶ
+1208920,株,かぶ,stock;share,1,一,一株,いっかぶ,,generated,benricho.org counter table; Tofugu counter list; Kotobank (Nihon Kokugo Daijiten) 一株,ひとかぶ
+1208920,株,かぶ,stock;share,2,二,二株,にかぶ,,generated,benricho.org counter table; Tofugu counter list,ふたかぶ
 1208920,株,かぶ,stock;share,3,三,三株,さんかぶ,,generated,,さんかぶ
 1208920,株,かぶ,stock;share,4,四,四株,よんかぶ,,generated,,よんかぶ
 1208920,株,かぶ,stock;share,5,五,五株,ごかぶ,,generated,,ごかぶ
@@ -87,8 +87,8 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1208920,株,かぶ,stock;share,9,九,九株,きゅうかぶ,,generated,,きゅうかぶ
 1208920,株,かぶ,stock;share,10,十,十株,じゅっかぶ,,generated,,じゅっかぶ
 1208920,株,かぶ,stock;share,何,何,何株,なんかぶ,,generated,,なんかぶ
-1214060,竿,さお,counter for flags (on poles);counter for long; thin Japanese sweets (e.g. yōkan),1,一,一竿,いっさお,いっかん,jmdict_mismatch,"jmdict has: いっかん; generated: いっさお; counter uses さお reading, not on-yomi かん",いっさお
-1214060,竿,さお,counter for flags (on poles);counter for long; thin Japanese sweets (e.g. yōkan),2,二,二竿,にさお,,generated,,にさお
+1214060,竿,さお,counter for flags (on poles);counter for long; thin Japanese sweets (e.g. yōkan),1,一,一竿,いっさお,いっかん,jmdict_mismatch,jmdict has: いっかん; generated: いっさお; JapanKnowledge 数え方 column (箪笥ひと棹); Open JTalk counter rules,ひとさお
+1214060,竿,さお,counter for flags (on poles);counter for long; thin Japanese sweets (e.g. yōkan),2,二,二竿,にさお,,generated,Open JTalk counter rules,ふたさお
 1214060,竿,さお,counter for flags (on poles);counter for long; thin Japanese sweets (e.g. yōkan),3,三,三竿,さんさお,さんかん,jmdict_mismatch,"jmdict has: さんかん; generated: さんさお; counter uses さお reading, not on-yomi かん",さんさお
 1214060,竿,さお,counter for flags (on poles);counter for long; thin Japanese sweets (e.g. yōkan),4,四,四竿,よんさお,,generated,,よんさお
 1214060,竿,さお,counter for flags (on poles);counter for long; thin Japanese sweets (e.g. yōkan),5,五,五竿,ごさお,,generated,,ごさお
@@ -154,7 +154,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1239560,局,きょく,game (of go; shogi; etc.),10,十,十局,じゅっきょく,,generated,,じゅっきょく
 1239560,局,きょく,game (of go; shogi; etc.),何,何,何局,なんきょく,,generated,,なんきょく
 1240530,玉,たま,okonomiyaki,1,一,一玉,いったま,いちだま,jmdict_mismatch,jmdict has: いちだま; generated: いったま; wago reading for 1; uncertain,ひとたま
-1240530,玉,たま,okonomiyaki,2,二,二玉,にたま,,generated,,にたま
+1240530,玉,たま,okonomiyaki,2,二,二玉,にたま,,generated,benricho.org counter table; Tofugu counter list,ふたたま
 1240530,玉,たま,okonomiyaki,3,三,三玉,さんたま,,generated,,さんたま
 1240530,玉,たま,okonomiyaki,4,四,四玉,よんたま,,generated,,よんたま
 1240530,玉,たま,okonomiyaki,5,五,五玉,ごたま,ごだま,jmdict_mismatch,jmdict has: ごだま; generated: ごたま; no rendaku for 5+たま,ごたま
@@ -165,7 +165,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1240530,玉,たま,okonomiyaki,10,十,十玉,じゅったま,,generated,,じゅったま
 1240530,玉,たま,okonomiyaki,何,何,何玉,なんたま,,generated,,なんたま
 1241750,筋,すじ,counter for long thin things;counter for roads or blocks when giving directions,1,一,一筋,いっすじ,ひとすじ,jmdict_mismatch,jmdict has: ひとすじ; generated: いっすじ; wago reading for 1,ひとすじ
-1241750,筋,すじ,counter for long thin things;counter for roads or blocks when giving directions,2,二,二筋,にすじ,,generated,,にすじ
+1241750,筋,すじ,counter for long thin things;counter for roads or blocks when giving directions,2,二,二筋,にすじ,,generated,JMdict 二筋道 ふたすじみち; Tofugu counter list,ふたすじ
 1241750,筋,すじ,counter for long thin things;counter for roads or blocks when giving directions,3,三,三筋,さんすじ,みすじ/ミスジ,jmdict_mismatch,"jmdict has: みすじ/ミスジ; generated: さんすじ; JMdict みすじ is beef cut name, not counter",さんすじ
 1241750,筋,すじ,counter for long thin things;counter for roads or blocks when giving directions,4,四,四筋,よんすじ,,generated,,よんすじ
 1241750,筋,すじ,counter for long thin things;counter for roads or blocks when giving directions,5,五,五筋,ごすじ,,generated,,ごすじ
@@ -208,7 +208,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1255940,件,けん,matter;affair;case;item;subject,9,九,九件,きゅうけん,,generated,,きゅうけん
 1255940,件,けん,matter;affair;case;item;subject,10,十,十件,じゅっけん,,generated,,じゅっけん
 1255940,件,けん,matter;affair;case;item;subject,何,何,何件,なんけん,,generated,,なんけん
-1260670,元,もと,counter for plants or trees,1,一,一元,いちもと,いちげん,jmdict_mismatch,"jmdict has: いちげん; generated: いちもと; counter uses もと reading, not on-yomi げん",いちもと
+1260670,元,もと,counter for plants or trees,1,一,一元,いちもと,いちげん,jmdict_mismatch,jmdict has: いちげん; generated: いちもと; Kotobank (Daijisen) 一本 ひともと,ひともと
 1260670,元,もと,counter for plants or trees,2,二,二元,にもと,にげん,jmdict_mismatch,"jmdict has: にげん; generated: にもと; counter uses もと reading, not on-yomi げん",にもと
 1260670,元,もと,counter for plants or trees,3,三,三元,さんもと,さんげん,jmdict_mismatch,"jmdict has: さんげん; generated: さんもと; counter uses もと reading, not on-yomi げん",さんもと
 1260670,元,もと,counter for plants or trees,4,四,四元,よんもと,,generated,,よんもと
@@ -242,7 +242,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1270910,語,ご,word;term,10,十,十語,じゅうご,,generated,,じゅうご
 1270910,語,ご,word;term,何,何,何語,なんご,なにご/なんご,jmdict_match,,なんご
 1275640,口,くち,counter for mouthfuls; shares (of money) and stove burners,1,一,一口,いっくち,ひとくち,jmdict_mismatch,jmdict has: ひとくち; generated: いっくち; wago reading for 1,ひとくち
-1275640,口,くち,counter for mouthfuls; shares (of money) and stove burners,2,二,二口,にくち,,generated,,にくち
+1275640,口,くち,counter for mouthfuls; shares (of money) and stove burners,2,二,二口,にくち,,generated,JMdict 二口女 ふたくちおんな; Open JTalk counter rules,ふたくち
 1275640,口,くち,counter for mouthfuls; shares (of money) and stove burners,3,三,三口,さんくち,,generated,,さんくち
 1275640,口,くち,counter for mouthfuls; shares (of money) and stove burners,4,四,四口,よんくち,,generated,,よんくち
 1275640,口,くち,counter for mouthfuls; shares (of money) and stove burners,5,五,五口,ごくち,,generated,,ごくち
@@ -297,7 +297,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1299680,皿,さら,serving;helping;course,10,十,十皿,じゅっさら,,generated,,じゅっさら
 1299680,皿,さら,serving;helping;course,何,何,何皿,なんさら,,generated,,なんさら
 1302680,山,やま,mountain;hill,1,一,一山,いちやま,ひとやま/いっさん,jmdict_mismatch,jmdict has: ひとやま/いっさん; generated: いちやま; wago reading for 1,ひとやま
-1302680,山,やま,mountain;hill,2,二,二山,にやま,,generated,,にやま
+1302680,山,やま,mountain;hill,2,二,二山,にやま,,generated,Tofugu counter list; Open JTalk counter rules,ふたやま
 1302680,山,やま,mountain;hill,3,三,三山,さんやま,さんざん,jmdict_mismatch,"jmdict has: さんざん; generated: さんやま; JMdict さんざん is 散々, not counter",さんやま
 1302680,山,やま,mountain;hill,4,四,四山,よんやま,,generated,,よんやま
 1302680,山,やま,mountain;hill,5,五,五山,ごやま,ごさん/ござん,jmdict_mismatch,jmdict has: ごさん/ござん; generated: ごやま; JMdict ごさん is 五山 proper noun,ごやま
@@ -352,18 +352,18 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1356740,畳,じょう,tatami mat (esp. as a measure of room size; either 1.82 sqm or 1.54 sqm),10,十,十畳,じゅうじょう,,generated,,じゅうじょう
 1356740,畳,じょう,tatami mat (esp. as a measure of room size; either 1.82 sqm or 1.54 sqm),何,何,何畳,なんじょう,,generated,,なんじょう
 1361130,振り,ふり,swing;shake;sweep;wave;wag,1,一,一振り,いっぷり,ひとふり,jmdict_mismatch,jmdict has: ひとふり; generated: いっぷり; wago reading for 1,ひとふり
-1361130,振り,ふり,swing;shake;sweep;wave;wag,2,二,二振り,にふり,,generated,,にふり
-1361130,振り,ふり,swing;shake;sweep;wave;wag,3,三,三振り,さんぶり,,generated,,さんぶり
+1361130,振り,ふり,swing;shake;sweep;wave;wag,2,二,二振り,にふり,,generated,Tofugu counter list; Open JTalk counter rules,ふたふり
+1361130,振り,ふり,swing;shake;sweep;wave;wag,3,三,三振り,さんぶり,,generated,Open JTalk counter rules,さんふり
 1361130,振り,ふり,swing;shake;sweep;wave;wag,4,四,四振り,よんふり,,generated,,よんふり
 1361130,振り,ふり,swing;shake;sweep;wave;wag,5,五,五振り,ごふり,,generated,,ごふり
-1361130,振り,ふり,swing;shake;sweep;wave;wag,6,六,六振り,ろっぷり,,generated,,ろっぷり
+1361130,振り,ふり,swing;shake;sweep;wave;wag,6,六,六振り,ろっぷり,,generated,Wiktionary Appendix:Japanese counters,ろくふり
 1361130,振り,ふり,swing;shake;sweep;wave;wag,7,七,七振り,ななふり,,generated,,ななふり
-1361130,振り,ふり,swing;shake;sweep;wave;wag,8,八,八振り,はっぷり,,generated,,はっぷり
+1361130,振り,ふり,swing;shake;sweep;wave;wag,8,八,八振り,はっぷり,,generated,Wiktionary Appendix:Japanese counters,はちふり
 1361130,振り,ふり,swing;shake;sweep;wave;wag,9,九,九振り,きゅうふり,,generated,,きゅうふり
 1361130,振り,ふり,swing;shake;sweep;wave;wag,10,十,十振り,じゅっぷり,,generated,,じゅっぷり
-1361130,振り,ふり,swing;shake;sweep;wave;wag,何,何,何振り,なんぶり,,generated,,なんぶり
+1361130,振り,ふり,swing;shake;sweep;wave;wag,何,何,何振り,なんぶり,,generated,Open JTalk counter rules,なんふり
 1366210,針,はり,counter for stitches,1,一,一針,いっぱり,,generated,wago for stitch counter,ひとはり
-1366210,針,はり,counter for stitches,2,二,二針,にはり,,generated,,にはり
+1366210,針,はり,counter for stitches,2,二,二針,にはり,,generated,Tofugu counter list; Open JTalk counter rules,ふたはり
 1366210,針,はり,counter for stitches,3,三,三針,さんばり,,generated,,さんばり
 1366210,針,はり,counter for stitches,4,四,四針,よんはり,,generated,,よんはり
 1366210,針,はり,counter for stitches,5,五,五針,ごはり,,generated,,ごはり
@@ -385,7 +385,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1383800,切り,きり,counter for slices (esp. thick slices);counter for cuts (of fish; meat; etc.),10,十,十切り,じゅっきり,,generated,,じゅっきり
 1383800,切り,きり,counter for slices (esp. thick slices);counter for cuts (of fish; meat; etc.),何,何,何切り,なんきり,,generated,,なんきり
 1384840,切れ,きれ,counter for scraps; pieces; etc.,1,一,一切れ,いっきれ,ひときれ,jmdict_mismatch,jmdict has: ひときれ; generated: いっきれ; wago reading for 1,ひときれ
-1384840,切れ,きれ,counter for scraps; pieces; etc.,2,二,二切れ,にきれ,,generated,,にきれ
+1384840,切れ,きれ,counter for scraps; pieces; etc.,2,二,二切れ,にきれ,,generated,benricho.org counter table; Open JTalk counter rules,ふたきれ
 1384840,切れ,きれ,counter for scraps; pieces; etc.,3,三,三切れ,さんきれ,,generated,,さんきれ
 1384840,切れ,きれ,counter for scraps; pieces; etc.,4,四,四切れ,よんきれ,,generated,,よんきれ
 1384840,切れ,きれ,counter for scraps; pieces; etc.,5,五,五切れ,ごきれ,,generated,,ごきれ
@@ -395,8 +395,8 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1384840,切れ,きれ,counter for scraps; pieces; etc.,9,九,九切れ,きゅうきれ,,generated,,きゅうきれ
 1384840,切れ,きれ,counter for scraps; pieces; etc.,10,十,十切れ,じゅっきれ,,generated,,じゅっきれ
 1384840,切れ,きれ,counter for scraps; pieces; etc.,何,何,何切れ,なんきれ,,generated,,なんきれ
-1385780,折,おり,counter for folded items,1,一,一折,いちおり,,generated,,いちおり
-1385780,折,おり,counter for folded items,2,二,二折,におり,,generated,,におり
+1385780,折,おり,counter for folded items,1,一,一折,いちおり,,generated,JMdict 一折り ひとおり; Tofugu counter list,ひとおり
+1385780,折,おり,counter for folded items,2,二,二折,におり,,generated,Tofugu counter list,ふたおり
 1385780,折,おり,counter for folded items,3,三,三折,さんおり,,generated,,さんおり
 1385780,折,おり,counter for folded items,4,四,四折,よんおり,,generated,,よんおり
 1385780,折,おり,counter for folded items,5,五,五折,ごおり,,generated,,ごおり
@@ -495,15 +495,15 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1415580,卓,たく,counter for tables; desks; etc.,10,十,十卓,じゅったく,,generated,,じゅったく
 1415580,卓,たく,counter for tables; desks; etc.,何,何,何卓,なんたく,,generated,,なんたく
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,1,一,一柱,いっぱしら,,generated,wago for deity counter,ひとはしら
-1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,2,二,二柱,にはしら,,generated,,にはしら
+1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,2,二,二柱,にはしら,,generated,benricho.org counter table; Kotobank (Nihon Kokugo Daijiten) 二柱,ふたはしら
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,3,三,三柱,さんばしら,,generated,,さんばしら
-1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,4,四,四柱,よんはしら,,generated,,よんはしら
+1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,4,四,四柱,よんはしら,,generated,benricho.org counter table,よはしら
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,5,五,五柱,ごはしら,,generated,,ごはしら
-1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,6,六,六柱,ろっぱしら,,generated,,ろっぱしら
+1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,6,六,六柱,ろっぱしら,,generated,benricho.org counter table,むはしら
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,7,七,七柱,ななはしら,,generated,,ななはしら
-1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,8,八,八柱,はっぱしら,,generated,,はっぱしら
+1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,8,八,八柱,はっぱしら,,generated,benricho.org counter table,やはしら
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,9,九,九柱,きゅうはしら,,generated,,きゅうはしら
-1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,10,十,十柱,じゅっぱしら,,generated,,じゅっぱしら
+1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,10,十,十柱,じゅっぱしら,,generated,benricho.org counter table,とはしら
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,何,何,何柱,なんばしら,,generated,,なんばしら
 1432840,通,つう,counter for messages; letters; notes; documents; etc.,1,一,一通,いっつう,いっつう,jmdict_match,,いっつう
 1432840,通,つう,counter for messages; letters; notes; documents; etc.,2,二,二通,につう,につう,jmdict_match,,につう
@@ -572,7 +572,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1445160,度,ど,counter for occurrences,10,十,十度,じゅうど,,generated,,じゅうど
 1445160,度,ど,counter for occurrences,何,何,何度,なんど,なんど,jmdict_match,,なんど
 1448350,棟,むね,counter for buildings; apartments; etc.,1,一,一棟,いちむね,ひとむね,jmdict_mismatch,jmdict has: ひとむね; generated: いちむね; wago reading for 1,ひとむね
-1448350,棟,むね,counter for buildings; apartments; etc.,2,二,二棟,にむね,,generated,,にむね
+1448350,棟,むね,counter for buildings; apartments; etc.,2,二,二棟,にむね,,generated,benricho.org counter table; Kotobank (Nihon Kokugo Daijiten) 二棟,ふたむね
 1448350,棟,むね,counter for buildings; apartments; etc.,3,三,三棟,さんむね,,generated,,さんむね
 1448350,棟,むね,counter for buildings; apartments; etc.,4,四,四棟,よんむね,,generated,,よんむね
 1448350,棟,むね,counter for buildings; apartments; etc.,5,五,五棟,ごむね,,generated,,ごむね
@@ -606,7 +606,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1473230,倍,ばい,times (as much);-fold,何,何,何倍,なんばい,,generated,,なんばい
 1477120,発,はつ,counter for engines (on an aircraft),1,一,一発,いっぱつ,いっぱつ,jmdict_match,,いっぱつ
 1477120,発,はつ,counter for engines (on an aircraft),2,二,二発,にはつ,,generated,,にはつ
-1477120,発,はつ,counter for engines (on an aircraft),3,三,三発,さんばつ,,generated,,さんばつ
+1477120,発,はつ,counter for engines (on an aircraft),3,三,三発,さんばつ,,generated,benricho.org counter table; Tofugu 発 counter page,さんぱつ
 1477120,発,はつ,counter for engines (on an aircraft),4,四,四発,よんはつ,,generated,,よんはつ
 1477120,発,はつ,counter for engines (on an aircraft),5,五,五発,ごはつ,,generated,,ごはつ
 1477120,発,はつ,counter for engines (on an aircraft),6,六,六発,ろっぱつ,,generated,,ろっぱつ
@@ -614,10 +614,10 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1477120,発,はつ,counter for engines (on an aircraft),8,八,八発,はっぱつ,,generated,,はっぱつ
 1477120,発,はつ,counter for engines (on an aircraft),9,九,九発,きゅうはつ,,generated,,きゅうはつ
 1477120,発,はつ,counter for engines (on an aircraft),10,十,十発,じゅっぱつ,,generated,,じゅっぱつ
-1477120,発,はつ,counter for engines (on an aircraft),何,何,何発,なんばつ,,generated,,なんばつ
+1477120,発,はつ,counter for engines (on an aircraft),何,何,何発,なんばつ,,generated,Open JTalk counter rules,なんぱつ
 1481480,版,はん,counter for editions of a publication,1,一,一版,いっぱん,いっぱん,jmdict_match,,いっぱん
 1481480,版,はん,counter for editions of a publication,2,二,二版,にはん,,generated,,にはん
-1481480,版,はん,counter for editions of a publication,3,三,三版,さんばん,,generated,,さんばん
+1481480,版,はん,counter for editions of a publication,3,三,三版,さんばん,,generated,Open JTalk counter rules,さんぱん
 1481480,版,はん,counter for editions of a publication,4,四,四版,よんはん,,generated,,よんはん
 1481480,版,はん,counter for editions of a publication,5,五,五版,ごはん,,generated,,ごはん
 1481480,版,はん,counter for editions of a publication,6,六,六版,ろっぱん,,generated,,ろっぱん
@@ -625,10 +625,10 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1481480,版,はん,counter for editions of a publication,8,八,八版,はっぱん,,generated,,はっぱん
 1481480,版,はん,counter for editions of a publication,9,九,九版,きゅうはん,,generated,,きゅうはん
 1481480,版,はん,counter for editions of a publication,10,十,十版,じゅっぱん,,generated,,じゅっぱん
-1481480,版,はん,counter for editions of a publication,何,何,何版,なんばん,,generated,,なんばん
+1481480,版,はん,counter for editions of a publication,何,何,何版,なんばん,,generated,Open JTalk counter rules,なんぱん
 1482110,晩,ばん,counter for nights,1,一,一晩,いちばん,ひとばん,jmdict_mismatch,jmdict has: ひとばん; generated: いちばん; wago reading for 1,ひとばん
 1482110,晩,ばん,counter for nights,2,二,二晩,にばん,ふたばん,jmdict_mismatch,jmdict has: ふたばん; generated: にばん; wago reading for 2,ふたばん
-1482110,晩,ばん,counter for nights,3,三,三晩,さんばん,,generated,,さんばん
+1482110,晩,ばん,counter for nights,3,三,三晩,さんばん,,generated,JMdict 三日三晩 みっかみばん; Tofugu counter list,みばん
 1482110,晩,ばん,counter for nights,4,四,四晩,よんばん,,generated,,よんばん
 1482110,晩,ばん,counter for nights,5,五,五晩,ごばん,,generated,,ごばん
 1482110,晩,ばん,counter for nights,6,六,六晩,ろくばん,,generated,,ろくばん
@@ -649,13 +649,13 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1482410,番目,ばんめ,the nth ...,10,十,十番目,じゅうばんめ,,generated,,じゅうばんめ
 1482410,番目,ばんめ,the nth ...,何,何,何番目,なんばんめ,なんばんめ,jmdict_match,,なんばんめ
 1487770,筆,ふで,(land) lot;plot,1,一,一筆,いっぷで,いっぴつ/ひとふで,jmdict_mismatch,jmdict has: いっぴつ/ひとふで; generated: いっぷで; wago reading for 1,ひとふで
-1487770,筆,ふで,(land) lot;plot,2,二,二筆,にふで,,generated,,にふで
+1487770,筆,ふで,(land) lot;plot,2,二,二筆,にふで,,generated,Tofugu counter list,ふたふで
 1487770,筆,ふで,(land) lot;plot,3,三,三筆,さんぶで,さんぴつ,jmdict_mismatch,jmdict has: さんぴつ; generated: さんぶで; uncertain: may use on-yomi さんぴつ; no rendaku for ふで with 3,さんふで
 1487770,筆,ふで,(land) lot;plot,4,四,四筆,よんふで,,generated,,よんふで
 1487770,筆,ふで,(land) lot;plot,5,五,五筆,ごふで,,generated,,ごふで
-1487770,筆,ふで,(land) lot;plot,6,六,六筆,ろっぷで,,generated,,ろっぷで
+1487770,筆,ふで,(land) lot;plot,6,六,六筆,ろっぷで,,generated,Wiktionary Appendix:Japanese counters,ろくふで
 1487770,筆,ふで,(land) lot;plot,7,七,七筆,ななふで,,generated,,ななふで
-1487770,筆,ふで,(land) lot;plot,8,八,八筆,はっぷで,,generated,,はっぷで
+1487770,筆,ふで,(land) lot;plot,8,八,八筆,はっぷで,,generated,Wiktionary Appendix:Japanese counters,はちふで
 1487770,筆,ふで,(land) lot;plot,9,九,九筆,きゅうふで,,generated,,きゅうふで
 1487770,筆,ふで,(land) lot;plot,10,十,十筆,じゅっぷで,,generated,,じゅっぷで
 1487770,筆,ふで,(land) lot;plot,何,何,何筆,なんぶで,,generated,,なんぶで
@@ -683,7 +683,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1499290,部,ぶ,counter for copies of a newspaper; magazine; book; etc.,何,何,何部,なんぶ,,generated,,なんぶ
 1500940,服,ふく,counter for doses of medicine; gulps of tea; puffs of a cigarette; etc.,1,一,一服,いっぷく,いっぷく,jmdict_match,,いっぷく
 1500940,服,ふく,counter for doses of medicine; gulps of tea; puffs of a cigarette; etc.,2,二,二服,にふく,,generated,,にふく
-1500940,服,ふく,counter for doses of medicine; gulps of tea; puffs of a cigarette; etc.,3,三,三服,さんぶく,,generated,,さんぶく
+1500940,服,ふく,counter for doses of medicine; gulps of tea; puffs of a cigarette; etc.,3,三,三服,さんぶく,,generated,Wikipedia Japanese counter word: f-row takes ぷ after 3 and 何; Kotobank (Daijisen) 服 gives ぷく only,さんぷく
 1500940,服,ふく,counter for doses of medicine; gulps of tea; puffs of a cigarette; etc.,4,四,四服,よんふく,,generated,,よんふく
 1500940,服,ふく,counter for doses of medicine; gulps of tea; puffs of a cigarette; etc.,5,五,五服,ごふく,,generated,,ごふく
 1500940,服,ふく,counter for doses of medicine; gulps of tea; puffs of a cigarette; etc.,6,六,六服,ろっぷく,,generated,,ろっぷく
@@ -691,21 +691,21 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1500940,服,ふく,counter for doses of medicine; gulps of tea; puffs of a cigarette; etc.,8,八,八服,はっぷく,,generated,,はっぷく
 1500940,服,ふく,counter for doses of medicine; gulps of tea; puffs of a cigarette; etc.,9,九,九服,きゅうふく,,generated,,きゅうふく
 1500940,服,ふく,counter for doses of medicine; gulps of tea; puffs of a cigarette; etc.,10,十,十服,じゅっぷく,,generated,,じゅっぷく
-1500940,服,ふく,counter for doses of medicine; gulps of tea; puffs of a cigarette; etc.,何,何,何服,なんぶく,,generated,,なんぶく
+1500940,服,ふく,counter for doses of medicine; gulps of tea; puffs of a cigarette; etc.,何,何,何服,なんぶく,,generated,Wikipedia Japanese counter word: f-row takes ぷ after 3 and 何; Kotobank (Daijisen) 服 gives ぷく only,なんぷく
 1501110,腹,はら,counter for hard roe,1,一,一腹,いっぱら,いっぷく/ひとはら,jmdict_mismatch,jmdict has: いっぷく/ひとはら; generated: いっぱら; wago reading for 1,ひとはら
-1501110,腹,はら,counter for hard roe,2,二,二腹,にはら,,generated,,にはら
-1501110,腹,はら,counter for hard roe,3,三,三腹,さんばら,,generated,,さんばら
+1501110,腹,はら,counter for hard roe,2,二,二腹,にはら,,generated,benricho.org counter table; Tofugu counter list,ふたはら
+1501110,腹,はら,counter for hard roe,3,三,三腹,さんばら,,generated,benricho.org counter table,さんはら
 1501110,腹,はら,counter for hard roe,4,四,四腹,よんはら,,generated,,よんはら
 1501110,腹,はら,counter for hard roe,5,五,五腹,ごはら,,generated,,ごはら
-1501110,腹,はら,counter for hard roe,6,六,六腹,ろっぱら,,generated,,ろっぱら
+1501110,腹,はら,counter for hard roe,6,六,六腹,ろっぱら,,generated,benricho.org counter table,ろくはら
 1501110,腹,はら,counter for hard roe,7,七,七腹,ななはら,,generated,,ななはら
 1501110,腹,はら,counter for hard roe,8,八,八腹,はっぱら,,generated,,はっぱら
 1501110,腹,はら,counter for hard roe,9,九,九腹,きゅうはら,,generated,,きゅうはら
 1501110,腹,はら,counter for hard roe,10,十,十腹,じゅっぱら,,generated,,じゅっぱら
-1501110,腹,はら,counter for hard roe,何,何,何腹,なんばら,,generated,,なんばら
+1501110,腹,はら,counter for hard roe,何,何,何腹,なんばら,,generated,3 is さんはら in benricho.org counter table; Open JTalk changes 3 and 何 alike,なんはら
 1511870,編,へん,volume (of a text),1,一,一編,いっぺん,いっぺん,jmdict_match,,いっぺん
 1511870,編,へん,volume (of a text),2,二,二編,にへん,,generated,,にへん
-1511870,編,へん,volume (of a text),3,三,三編,さんべん,,generated,,さんべん
+1511870,編,へん,volume (of a text),3,三,三編,さんべん,,generated,benricho.org counter table; Open JTalk counter rules,さんぺん
 1511870,編,へん,volume (of a text),4,四,四編,よんへん,,generated,,よんへん
 1511870,編,へん,volume (of a text),5,五,五編,ごへん,,generated,,ごへん
 1511870,編,へん,volume (of a text),6,六,六編,ろっぺん,,generated,,ろっぺん
@@ -713,10 +713,10 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1511870,編,へん,volume (of a text),8,八,八編,はっぺん,,generated,,はっぺん
 1511870,編,へん,volume (of a text),9,九,九編,きゅうへん,,generated,,きゅうへん
 1511870,編,へん,volume (of a text),10,十,十編,じゅっぺん,,generated,,じゅっぺん
-1511870,編,へん,volume (of a text),何,何,何編,なんべん,,generated,,なんべん
+1511870,編,へん,volume (of a text),何,何,何編,なんべん,,generated,Open JTalk counter rules,なんぺん
 1514050,舗,ほ,counter for foldable things such as maps; etc.,1,一,一舗,いっぽ,,generated,,いっぽ
 1514050,舗,ほ,counter for foldable things such as maps; etc.,2,二,二舗,にほ,,generated,,にほ
-1514050,舗,ほ,counter for foldable things such as maps; etc.,3,三,三舗,さんぼ,,generated,,さんぼ
+1514050,舗,ほ,counter for foldable things such as maps; etc.,3,三,三舗,さんぼ,,generated,Kotobank (Daijisen) 舗 gives ぽ as the only changed form,さんぽ
 1514050,舗,ほ,counter for foldable things such as maps; etc.,4,四,四舗,よんほ,,generated,,よんほ
 1514050,舗,ほ,counter for foldable things such as maps; etc.,5,五,五舗,ごほ,,generated,,ごほ
 1514050,舗,ほ,counter for foldable things such as maps; etc.,6,六,六舗,ろっぽ,,generated,,ろっぽ
@@ -736,28 +736,28 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1514300,歩,ほ,counter for steps,9,九,九歩,きゅうほ,,generated,,きゅうほ
 1514300,歩,ほ,counter for steps,10,十,十歩,じゅっぽ,,generated,,じゅっぽ
 1514300,歩,ほ,counter for steps,何,何,何歩,なんぼ,なんぽ,jmdict_mismatch,jmdict has: なんぽ; generated: なんぼ; 歩 uses p-sound not b-sound for 何,なんぽ
-1515340,包み,つつみ,counter for wrapped objects,1,一,一包み,いっつつみ,,generated,,いっつつみ
-1515340,包み,つつみ,counter for wrapped objects,2,二,二包み,につつみ,,generated,,につつみ
+1515340,包み,つつみ,counter for wrapped objects,1,一,一包み,いっつつみ,,generated,Tofugu counter list; Kotobank (Daijisen) 一包み,ひとつつみ
+1515340,包み,つつみ,counter for wrapped objects,2,二,二包み,につつみ,,generated,Tofugu counter list,ふたつつみ
 1515340,包み,つつみ,counter for wrapped objects,3,三,三包み,さんつつみ,,generated,,さんつつみ
 1515340,包み,つつみ,counter for wrapped objects,4,四,四包み,よんつつみ,,generated,,よんつつみ
 1515340,包み,つつみ,counter for wrapped objects,5,五,五包み,ごつつみ,,generated,,ごつつみ
 1515340,包み,つつみ,counter for wrapped objects,6,六,六包み,ろっつつみ,,generated,6 does not get sokuon before t-row,ろくつつみ
 1515340,包み,つつみ,counter for wrapped objects,7,七,七包み,ななつつみ,,generated,,ななつつみ
-1515340,包み,つつみ,counter for wrapped objects,8,八,八包み,はっつつみ,,generated,,はっつつみ
+1515340,包み,つつみ,counter for wrapped objects,8,八,八包み,はっつつみ,,generated,Wiktionary Appendix:Japanese counters,はちつつみ
 1515340,包み,つつみ,counter for wrapped objects,9,九,九包み,きゅうつつみ,,generated,,きゅうつつみ
 1515340,包み,つつみ,counter for wrapped objects,10,十,十包み,じゅっつつみ,,generated,,じゅっつつみ
 1515340,包み,つつみ,counter for wrapped objects,何,何,何包み,なんつつみ,,generated,,なんつつみ
 1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),1,一,一房,いっぷさ,ひとふさ,jmdict_mismatch,jmdict has: ひとふさ; generated: いっぷさ; wago reading for 1,ひとふさ
-1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),2,二,二房,にふさ,,generated,,にふさ
-1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),3,三,三房,さんぶさ,,generated,,さんぶさ
+1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),2,二,二房,にふさ,,generated,benricho.org counter table; Tofugu counter list,ふたふさ
+1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),3,三,三房,さんぶさ,,generated,benricho.org counter table,さんふさ
 1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),4,四,四房,よんふさ,しぶさ,jmdict_mismatch,jmdict has: しぶさ; generated: よんふさ; JMdict しぶさ may be archaic,よんふさ
 1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),5,五,五房,ごふさ,,generated,,ごふさ
-1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),6,六,六房,ろっぷさ,,generated,,ろっぷさ
+1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),6,六,六房,ろっぷさ,,generated,benricho.org counter table,ろくふさ
 1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),7,七,七房,ななふさ,,generated,,ななふさ
-1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),8,八,八房,はっぷさ,,generated,,はっぷさ
+1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),8,八,八房,はっぷさ,,generated,benricho.org counter table,はちふさ
 1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),9,九,九房,きゅうふさ,,generated,,きゅうふさ
-1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),10,十,十房,じゅっぷさ,,generated,,じゅっぷさ
-1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),何,何,何房,なんぶさ,,generated,,なんぶさ
+1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),10,十,十房,じゅっぷさ,,generated,benricho.org counter table; Open JTalk counter rules,じゅっふさ
+1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),何,何,何房,なんぶさ,,generated,3 is さんふさ in benricho.org counter table; Open JTalk changes 3 and 何 alike,なんふさ
 1522150,本,ほん,counter for long; cylindrical things;counter for films; TV shows; etc.;counter f,1,一,一本,いっぽん,いっぽん,jmdict_match,,いっぽん
 1522150,本,ほん,counter for long; cylindrical things;counter for films; TV shows; etc.;counter f,2,二,二本,にほん,にほん,jmdict_match,,にほん
 1522150,本,ほん,counter for long; cylindrical things;counter for films; TV shows; etc.;counter f,3,三,三本,さんぼん,さんぼん,jmdict_match,,さんぼん
@@ -781,7 +781,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1524610,枚,まい,counter for thin; flat objects (e.g. sheets of paper; plates; coins),10,十,十枚,じゅうまい,,generated,,じゅうまい
 1524610,枚,まい,counter for thin; flat objects (e.g. sheets of paper; plates; coins),何,何,何枚,なんまい,,generated,,なんまい
 1524750,幕,まく,act (in a play),1,一,一幕,いちまく,ひとまく,jmdict_mismatch,jmdict has: ひとまく; generated: いちまく; wago reading for 1,ひとまく
-1524750,幕,まく,act (in a play),2,二,二幕,にまく,,generated,,にまく
+1524750,幕,まく,act (in a play),2,二,二幕,にまく,,generated,Tofugu counter list; Open JTalk counter rules,ふたまく
 1524750,幕,まく,act (in a play),3,三,三幕,さんまく,,generated,,さんまく
 1524750,幕,まく,act (in a play),4,四,四幕,よんまく,,generated,,よんまく
 1524750,幕,まく,act (in a play),5,五,五幕,ごまく,,generated,,ごまく
@@ -791,17 +791,17 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1524750,幕,まく,act (in a play),9,九,九幕,きゅうまく,,generated,,きゅうまく
 1524750,幕,まく,act (in a play),10,十,十幕,じゅうまく,,generated,,じゅうまく
 1524750,幕,まく,act (in a play),何,何,何幕,なんまく,,generated,,なんまく
-1547530,翼,つばさ,counter for birds or bird wings,1,一,一翼,いっつばさ,いちよく,jmdict_mismatch,jmdict has: いちよく; generated: いっつばさ; on-yomi よく is standard for 翼,いちよく
-1547530,翼,つばさ,counter for birds or bird wings,2,二,二翼,につばさ,,generated,on-yomi よく is standard for 翼 counter,によく
-1547530,翼,つばさ,counter for birds or bird wings,3,三,三翼,さんつばさ,,generated,on-yomi よく is standard for 翼 counter,さんよく
-1547530,翼,つばさ,counter for birds or bird wings,4,四,四翼,よんつばさ,,generated,on-yomi よく is standard for 翼 counter,よんよく
-1547530,翼,つばさ,counter for birds or bird wings,5,五,五翼,ごつばさ,,generated,on-yomi よく is standard for 翼 counter,ごよく
-1547530,翼,つばさ,counter for birds or bird wings,6,六,六翼,ろっつばさ,,generated,on-yomi よく is standard for 翼 counter,ろくよく
-1547530,翼,つばさ,counter for birds or bird wings,7,七,七翼,ななつばさ,,generated,on-yomi よく is standard for 翼 counter,ななよく
-1547530,翼,つばさ,counter for birds or bird wings,8,八,八翼,はっつばさ,,generated,on-yomi よく is standard for 翼 counter,はちよく
-1547530,翼,つばさ,counter for birds or bird wings,9,九,九翼,きゅうつばさ,,generated,on-yomi よく is standard for 翼 counter,きゅうよく
-1547530,翼,つばさ,counter for birds or bird wings,10,十,十翼,じゅっつばさ,,generated,on-yomi よく is standard for 翼 counter,じゅうよく
-1547530,翼,つばさ,counter for birds or bird wings,何,何,何翼,なんつばさ,,generated,on-yomi よく is standard for 翼 counter,なんよく
+1547530,翼,よく,counter for birds or bird wings,1,一,一翼,いっつばさ,いちよく,jmdict_mismatch,jmdict has: いちよく; generated: いっつばさ; on-yomi よく is standard for 翼,いちよく
+1547530,翼,よく,counter for birds or bird wings,2,二,二翼,につばさ,,generated,on-yomi よく is standard for 翼 counter; JMdict 一翼 いちよく,によく
+1547530,翼,よく,counter for birds or bird wings,3,三,三翼,さんつばさ,,generated,on-yomi よく is standard for 翼 counter; JMdict 一翼 いちよく,さんよく
+1547530,翼,よく,counter for birds or bird wings,4,四,四翼,よんつばさ,,generated,on-yomi よく is standard for 翼 counter; JMdict 一翼 いちよく,よんよく
+1547530,翼,よく,counter for birds or bird wings,5,五,五翼,ごつばさ,,generated,on-yomi よく is standard for 翼 counter; JMdict 一翼 いちよく,ごよく
+1547530,翼,よく,counter for birds or bird wings,6,六,六翼,ろっつばさ,,generated,on-yomi よく is standard for 翼 counter; JMdict 一翼 いちよく,ろくよく
+1547530,翼,よく,counter for birds or bird wings,7,七,七翼,ななつばさ,,generated,on-yomi よく is standard for 翼 counter; JMdict 一翼 いちよく,ななよく
+1547530,翼,よく,counter for birds or bird wings,8,八,八翼,はっつばさ,,generated,on-yomi よく is standard for 翼 counter; JMdict 一翼 いちよく,はちよく
+1547530,翼,よく,counter for birds or bird wings,9,九,九翼,きゅうつばさ,,generated,on-yomi よく is standard for 翼 counter; JMdict 一翼 いちよく,きゅうよく
+1547530,翼,よく,counter for birds or bird wings,10,十,十翼,じゅっつばさ,,generated,on-yomi よく is standard for 翼 counter; JMdict 一翼 いちよく,じゅうよく
+1547530,翼,よく,counter for birds or bird wings,何,何,何翼,なんつばさ,,generated,on-yomi よく is standard for 翼 counter; JMdict 一翼 いちよく,なんよく
 1552890,粒,つぶ,counter for small round objects including grains; seeds; pills; drops,1,一,一粒,いっつぶ,ひとつぶ/いちりゅう,jmdict_mismatch,jmdict has: ひとつぶ/いちりゅう; generated: いっつぶ; wago reading for 1,ひとつぶ
 1552890,粒,つぶ,counter for small round objects including grains; seeds; pills; drops,2,二,二粒,につぶ,ふたつぶ,jmdict_mismatch,jmdict has: ふたつぶ; generated: につぶ; wago reading for 2,ふたつぶ
 1552890,粒,つぶ,counter for small round objects including grains; seeds; pills; drops,3,三,三粒,さんつぶ,,generated,,さんつぶ
@@ -835,8 +835,8 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1558330,列,れつ,counter for rows,9,九,九列,きゅうれつ,,generated,,きゅうれつ
 1558330,列,れつ,counter for rows,10,十,十列,じゅうれつ,,generated,,じゅうれつ
 1558330,列,れつ,counter for rows,何,何,何列,なんれつ,,generated,,なんれつ
-1562780,椀,わん,counter for bowls of food or drink,1,一,一椀,いちわん,,generated,,いちわん
-1562780,椀,わん,counter for bowls of food or drink,2,二,二椀,にわん,,generated,,にわん
+1562780,椀,わん,counter for bowls of food or drink,1,一,一椀,いちわん,,generated,Tofugu counter list; Wikipedia 助数詞,ひとわん
+1562780,椀,わん,counter for bowls of food or drink,2,二,二椀,にわん,,generated,Tofugu counter list; Wikipedia 助数詞,ふたわん
 1562780,椀,わん,counter for bowls of food or drink,3,三,三椀,さんわん,,generated,,さんわん
 1562780,椀,わん,counter for bowls of food or drink,4,四,四椀,よんわん,,generated,,よんわん
 1562780,椀,わん,counter for bowls of food or drink,5,五,五椀,ごわん,,generated,,ごわん
@@ -846,17 +846,17 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1562780,椀,わん,counter for bowls of food or drink,9,九,九椀,きゅうわん,,generated,,きゅうわん
 1562780,椀,わん,counter for bowls of food or drink,10,十,十椀,じゅうわん,,generated,,じゅうわん
 1562780,椀,わん,counter for bowls of food or drink,何,何,何椀,なんわん,,generated,,なんわん
-1577620,冠,かんむり,counter for titles,1,一,一冠,いっかんむり,,generated,,いっかんむり
-1577620,冠,かんむり,counter for titles,2,二,二冠,にかんむり,,generated,,にかんむり
-1577620,冠,かんむり,counter for titles,3,三,三冠,さんかんむり,,generated,,さんかんむり
-1577620,冠,かんむり,counter for titles,4,四,四冠,よんかんむり,,generated,,よんかんむり
-1577620,冠,かんむり,counter for titles,5,五,五冠,ごかんむり,,generated,,ごかんむり
-1577620,冠,かんむり,counter for titles,6,六,六冠,ろっかんむり,,generated,,ろっかんむり
-1577620,冠,かんむり,counter for titles,7,七,七冠,ななかんむり,,generated,,ななかんむり
-1577620,冠,かんむり,counter for titles,8,八,八冠,はっかんむり,,generated,,はっかんむり
-1577620,冠,かんむり,counter for titles,9,九,九冠,きゅうかんむり,,generated,,きゅうかんむり
-1577620,冠,かんむり,counter for titles,10,十,十冠,じゅっかんむり,,generated,,じゅっかんむり
-1577620,冠,かんむり,counter for titles,何,何,何冠,なんかんむり,,generated,,なんかんむり
+1577620,冠,かん,counter for titles,1,一,一冠,いっかんむり,,generated,counter is かん as in JMdict 三冠王 さんかんおう; sound per Open JTalk counter rules,いっかん
+1577620,冠,かん,counter for titles,2,二,二冠,にかんむり,,generated,counter is かん as in JMdict 三冠王 さんかんおう; sound per Open JTalk counter rules,にかん
+1577620,冠,かん,counter for titles,3,三,三冠,さんかんむり,,generated,JMdict 三冠王 さんかんおう; counter is かん,さんかん
+1577620,冠,かん,counter for titles,4,四,四冠,よんかんむり,,generated,counter is かん as in JMdict 三冠王 さんかんおう; sound per Open JTalk counter rules,よんかん
+1577620,冠,かん,counter for titles,5,五,五冠,ごかんむり,,generated,counter is かん as in JMdict 三冠王 さんかんおう; sound per Open JTalk counter rules,ごかん
+1577620,冠,かん,counter for titles,6,六,六冠,ろっかんむり,,generated,counter is かん as in JMdict 三冠王 さんかんおう; sound per Open JTalk counter rules,ろっかん
+1577620,冠,かん,counter for titles,7,七,七冠,ななかんむり,,generated,counter is かん as in JMdict 三冠王 さんかんおう; sound per Open JTalk counter rules,ななかん
+1577620,冠,かん,counter for titles,8,八,八冠,はっかんむり,,generated,counter is かん as in JMdict 三冠王 さんかんおう; sound per Open JTalk counter rules,はっかん
+1577620,冠,かん,counter for titles,9,九,九冠,きゅうかんむり,,generated,counter is かん as in JMdict 三冠王 さんかんおう; sound per Open JTalk counter rules,きゅうかん
+1577620,冠,かん,counter for titles,10,十,十冠,じゅっかんむり,,generated,counter is かん as in JMdict 三冠王 さんかんおう; sound per Open JTalk counter rules,じゅっかん
+1577620,冠,かん,counter for titles,何,何,何冠,なんかんむり,,generated,counter is かん as in JMdict 三冠王 さんかんおう; sound per Open JTalk counter rules,なんかん
 1577650,管,かん,counter for tube-shaped objects,1,一,一管,いっかん,いっかん,jmdict_match,,いっかん
 1577650,管,かん,counter for tube-shaped objects,2,二,二管,にかん,,generated,,にかん
 1577650,管,かん,counter for tube-shaped objects,3,三,三管,さんかん,,generated,,さんかん
@@ -890,17 +890,17 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1583370,匹,ひき,counter for small animals,9,九,九匹,きゅうひき,,generated,,きゅうひき
 1583370,匹,ひき,counter for small animals,10,十,十匹,じゅっぴき,,generated,,じゅっぴき
 1583370,匹,ひき,counter for small animals,何,何,何匹,なんびき,,generated,,なんびき
-1583390,俵,たわら,counter for sacks (of rice; potatoes; coal; etc.),1,一,一俵,いったわら,いっぴょう,jmdict_mismatch,jmdict has: いっぴょう; generated: いったわら; uncertain: wago for counter たわら,ひとたわら
-1583390,俵,たわら,counter for sacks (of rice; potatoes; coal; etc.),2,二,二俵,にたわら,,generated,,にたわら
-1583390,俵,たわら,counter for sacks (of rice; potatoes; coal; etc.),3,三,三俵,さんたわら,,generated,,さんたわら
-1583390,俵,たわら,counter for sacks (of rice; potatoes; coal; etc.),4,四,四俵,よんたわら,,generated,,よんたわら
-1583390,俵,たわら,counter for sacks (of rice; potatoes; coal; etc.),5,五,五俵,ごたわら,,generated,,ごたわら
-1583390,俵,たわら,counter for sacks (of rice; potatoes; coal; etc.),6,六,六俵,ろったわら,,generated,6 does not get sokuon before t-row,ろくたわら
-1583390,俵,たわら,counter for sacks (of rice; potatoes; coal; etc.),7,七,七俵,ななたわら,,generated,,ななたわら
-1583390,俵,たわら,counter for sacks (of rice; potatoes; coal; etc.),8,八,八俵,はったわら,,generated,,はったわら
-1583390,俵,たわら,counter for sacks (of rice; potatoes; coal; etc.),9,九,九俵,きゅうたわら,,generated,,きゅうたわら
-1583390,俵,たわら,counter for sacks (of rice; potatoes; coal; etc.),10,十,十俵,じゅったわら,,generated,,じゅったわら
-1583390,俵,たわら,counter for sacks (of rice; potatoes; coal; etc.),何,何,何俵,なんたわら,,generated,,なんたわら
+1583390,俵,ひょう,counter for sacks (of rice; potatoes; coal; etc.),1,一,一俵,いったわら,いっぴょう,jmdict_mismatch,jmdict has: いっぴょう; generated: いったわら; JMdict 一俵 いっぴょう; counter is ひょう,いっぴょう
+1583390,俵,ひょう,counter for sacks (of rice; potatoes; coal; etc.),2,二,二俵,にたわら,,generated,counter is ひょう as in JMdict 一俵 いっぴょう; sound per Open JTalk counter rules,にひょう
+1583390,俵,ひょう,counter for sacks (of rice; potatoes; coal; etc.),3,三,三俵,さんたわら,,generated,counter is ひょう as in JMdict 一俵 いっぴょう; sound per Open JTalk counter rules,さんびょう
+1583390,俵,ひょう,counter for sacks (of rice; potatoes; coal; etc.),4,四,四俵,よんたわら,,generated,counter is ひょう as in JMdict 一俵 いっぴょう; sound per Open JTalk counter rules,よんひょう
+1583390,俵,ひょう,counter for sacks (of rice; potatoes; coal; etc.),5,五,五俵,ごたわら,,generated,counter is ひょう as in JMdict 一俵 いっぴょう; sound per Open JTalk counter rules,ごひょう
+1583390,俵,ひょう,counter for sacks (of rice; potatoes; coal; etc.),6,六,六俵,ろったわら,,generated,counter is ひょう as in JMdict 一俵 いっぴょう; sound per Open JTalk counter rules,ろっぴょう
+1583390,俵,ひょう,counter for sacks (of rice; potatoes; coal; etc.),7,七,七俵,ななたわら,,generated,counter is ひょう as in JMdict 一俵 いっぴょう; sound per Open JTalk counter rules,ななひょう
+1583390,俵,ひょう,counter for sacks (of rice; potatoes; coal; etc.),8,八,八俵,はったわら,,generated,counter is ひょう as in JMdict 一俵 いっぴょう; sound per Open JTalk counter rules,はっぴょう
+1583390,俵,ひょう,counter for sacks (of rice; potatoes; coal; etc.),9,九,九俵,きゅうたわら,,generated,counter is ひょう as in JMdict 一俵 いっぴょう; sound per Open JTalk counter rules,きゅうひょう
+1583390,俵,ひょう,counter for sacks (of rice; potatoes; coal; etc.),10,十,十俵,じゅったわら,,generated,counter is ひょう as in JMdict 一俵 いっぴょう; sound per Open JTalk counter rules,じゅっぴょう
+1583390,俵,ひょう,counter for sacks (of rice; potatoes; coal; etc.),何,何,何俵,なんたわら,,generated,counter is ひょう as in JMdict 一俵 いっぴょう; sound per Open JTalk counter rules,なんびょう
 1584695,面,めん,counter for broad; flat objects; levels or stages; e.g. in a video game,1,一,一面,いちめん,いちめん,jmdict_match,,いちめん
 1584695,面,めん,counter for broad; flat objects; levels or stages; e.g. in a video game,2,二,二面,にめん,,generated,,にめん
 1584695,面,めん,counter for broad; flat objects; levels or stages; e.g. in a video game,3,三,三面,さんめん,さんめん,jmdict_match,,さんめん
@@ -956,14 +956,14 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1597470,着,ちゃく,counter for items or suits of clothing,9,九,九着,きゅうちゃく,,generated,,きゅうちゃく
 1597470,着,ちゃく,counter for items or suits of clothing,10,十,十着,じゅっちゃく,,generated,,じゅっちゃく
 1597470,着,ちゃく,counter for items or suits of clothing,何,何,何着,なんちゃく,,generated,,なんちゃく
-1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),1,一,一船,いっぷね,,generated,,いっぷね
-1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),2,二,二船,にふね,,generated,,にふね
-1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),3,三,三船,さんぶね,,generated,,さんぶね
+1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),1,一,一船,いっぷね,,generated,Tofugu counter list; Kotobank (Nihon Kokugo Daijiten) 一船,ひとふね
+1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),2,二,二船,にふね,,generated,Tofugu counter list,ふたふね
+1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),3,三,三船,さんぶね,,generated,Tofugu counter list: 3 may take the native numeral,みふね
 1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),4,四,四船,よんふね,,generated,,よんふね
 1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),5,五,五船,ごふね,,generated,,ごふね
-1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),6,六,六船,ろっぷね,,generated,,ろっぷね
+1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),6,六,六船,ろっぷね,,generated,Wiktionary Appendix:Japanese counters (舟),ろくふね
 1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),7,七,七船,ななふね,,generated,,ななふね
-1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),8,八,八船,はっぷね,,generated,,はっぷね
+1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),8,八,八船,はっぷね,,generated,Wiktionary Appendix:Japanese counters (舟),はちふね
 1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),9,九,九船,きゅうふね,,generated,,きゅうふね
 1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),10,十,十船,じゅっぷね,,generated,,じゅっぷね
 1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),何,何,何船,なんぶね,,generated,,なんぶね
@@ -998,7 +998,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1607320,把,わ,counter for bundles,7,七,七把,ななわ,,generated,,ななわ
 1607320,把,わ,counter for bundles,8,八,八把,はちわ,,generated,,はちわ
 1607320,把,わ,counter for bundles,9,九,九把,きゅうわ,,generated,,きゅうわ
-1607320,把,わ,counter for bundles,10,十,十把,じゅうわ,,generated,,じゅうわ
+1607320,把,わ,counter for bundles,10,十,十把,じゅうわ,,generated,JMdict 十把一絡げ じゅっぱひとからげ; benricho.org counter table,じゅっぱ
 1607320,把,わ,counter for bundles,何,何,何把,なんわ,,generated,,なんわ
 1633480,錠,じょう,tablet;pill,1,一,一錠,いちじょう,いちじょう,jmdict_match,,いちじょう
 1633480,錠,じょう,tablet;pill,2,二,二錠,にじょう,,generated,,にじょう
@@ -1033,7 +1033,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1634040,問,もん,counter for questions,9,九,九問,きゅうもん,,generated,,きゅうもん
 1634040,問,もん,counter for questions,10,十,十問,じゅうもん,,generated,,じゅうもん
 1634040,問,もん,counter for questions,何,何,何問,なんもん,,generated,,なんもん
-1853450,締め,しめ,counter for bundles (of wood; cotton; etc.),1,一,一締め,いっしめ,,generated,,いっしめ
+1853450,締め,しめ,counter for bundles (of wood; cotton; etc.),1,一,一締め,いっしめ,,generated,Kotobank (Nihon Kokugo Daijiten) 一締,ひとしめ
 1853450,締め,しめ,counter for bundles (of wood; cotton; etc.),2,二,二締め,にしめ,,generated,,にしめ
 1853450,締め,しめ,counter for bundles (of wood; cotton; etc.),3,三,三締め,さんしめ,,generated,,さんしめ
 1853450,締め,しめ,counter for bundles (of wood; cotton; etc.),4,四,四締め,よんしめ,,generated,,よんしめ
@@ -1125,7 +1125,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2083100,日,にち,counter for days,2,二,二日,ににち,ふつか,jmdict_mismatch,jmdict has: ふつか; generated: ににち; 日 counter is irregular,ふつか
 2083100,日,にち,counter for days,3,三,三日,さんにち,みっか,jmdict_mismatch,jmdict has: みっか; generated: さんにち; 日 counter is irregular,みっか
 2083100,日,にち,counter for days,4,四,四日,よんにち,よっか,jmdict_mismatch,jmdict has: よっか; generated: よんにち; 日 counter is irregular,よっか
-2083100,日,にち,counter for days,5,五,五日,ごにち,いつか/ごにち,jmdict_match,,ごにち
+2083100,日,にち,counter for days,5,五,五日,ごにち,いつか/ごにち,jmdict_match,benricho.org counter table; JMdict marks ごにち as irregular,いつか
 2083100,日,にち,counter for days,6,六,六日,ろくにち,むいか/むゆか/むよか,jmdict_mismatch,jmdict has: むいか/むゆか/むよか; generated: ろくにち; 日 counter is irregular,むいか
 2083100,日,にち,counter for days,7,七,七日,ななにち,なのか/なぬか,jmdict_mismatch,jmdict has: なのか/なぬか; generated: ななにち; 日 counter is irregular,なのか
 2083100,日,にち,counter for days,8,八,八日,はちにち,ようか,jmdict_mismatch,jmdict has: ようか; generated: はちにち; 日 counter is irregular,ようか
@@ -1178,18 +1178,18 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2149890,人,にん,counter for people,何,何,何人,なんにん,なんにん/なにびと/なんびと/なんぴと/なにじん,jmdict_match,,なんにん
 2386360,分間,ふんかん,minutes (period of),1,一,一分間,いっぷんかん,,generated,,いっぷんかん
 2386360,分間,ふんかん,minutes (period of),2,二,二分間,にふんかん,,generated,,にふんかん
-2386360,分間,ふんかん,minutes (period of),3,三,三分間,さんぶんかん,,generated,,さんぶんかん
-2386360,分間,ふんかん,minutes (period of),4,四,四分間,よんふんかん,,generated,,よんふんかん
+2386360,分間,ふんかん,minutes (period of),3,三,三分間,さんぶんかん,,generated,JMdict 三分 さんぷん; Open JTalk counter rules,さんぷんかん
+2386360,分間,ふんかん,minutes (period of),4,四,四分間,よんふんかん,,generated,JMdict 四分 よんぷん; Open JTalk counter rules,よんぷんかん
 2386360,分間,ふんかん,minutes (period of),5,五,五分間,ごふんかん,,generated,,ごふんかん
 2386360,分間,ふんかん,minutes (period of),6,六,六分間,ろっぷんかん,,generated,,ろっぷんかん
 2386360,分間,ふんかん,minutes (period of),7,七,七分間,ななふんかん,,generated,,ななふんかん
 2386360,分間,ふんかん,minutes (period of),8,八,八分間,はっぷんかん,,generated,,はっぷんかん
 2386360,分間,ふんかん,minutes (period of),9,九,九分間,きゅうふんかん,,generated,,きゅうふんかん
 2386360,分間,ふんかん,minutes (period of),10,十,十分間,じゅっぷんかん,,generated,,じゅっぷんかん
-2386360,分間,ふんかん,minutes (period of),何,何,何分間,なんぶんかん,,generated,,なんぶんかん
+2386360,分間,ふんかん,minutes (period of),何,何,何分間,なんぶんかん,,generated,JMdict 何分 なんぷん; Open JTalk counter rules,なんぷんかん
 2648780,品,ひん,counter for items (of food; etc.);counter for dishes or courses (at a restaurant,1,一,一品,いっぴん,いっぴん/ひとしな,jmdict_match,,いっぴん
 2648780,品,ひん,counter for items (of food; etc.);counter for dishes or courses (at a restaurant,2,二,二品,にひん,,generated,,にひん
-2648780,品,ひん,counter for items (of food; etc.);counter for dishes or courses (at a restaurant,3,三,三品,さんびん,,generated,,さんびん
+2648780,品,ひん,counter for items (of food; etc.);counter for dishes or courses (at a restaurant,3,三,三品,さんびん,,generated,benricho.org counter table; Open JTalk counter rules,さんぴん
 2648780,品,ひん,counter for items (of food; etc.);counter for dishes or courses (at a restaurant,4,四,四品,よんひん,,generated,,よんひん
 2648780,品,ひん,counter for items (of food; etc.);counter for dishes or courses (at a restaurant,5,五,五品,ごひん,,generated,,ごひん
 2648780,品,ひん,counter for items (of food; etc.);counter for dishes or courses (at a restaurant,6,六,六品,ろっぴん,,generated,,ろっぴん
@@ -1197,9 +1197,9 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2648780,品,ひん,counter for items (of food; etc.);counter for dishes or courses (at a restaurant,8,八,八品,はっぴん,,generated,,はっぴん
 2648780,品,ひん,counter for items (of food; etc.);counter for dishes or courses (at a restaurant,9,九,九品,きゅうひん,くほん/ここのしな,jmdict_mismatch,jmdict has: くほん/ここのしな; generated: きゅうひん; JMdict くほん is Buddhist term,きゅうひん
 2648780,品,ひん,counter for items (of food; etc.);counter for dishes or courses (at a restaurant,10,十,十品,じゅっぴん,,generated,,じゅっぴん
-2648780,品,ひん,counter for items (of food; etc.);counter for dishes or courses (at a restaurant,何,何,何品,なんびん,,generated,,なんびん
+2648780,品,ひん,counter for items (of food; etc.);counter for dishes or courses (at a restaurant,何,何,何品,なんびん,,generated,Open JTalk counter rules,なんぴん
 2800530,回り,まわり,round;turn,1,一,一回り,いちまわり,ひとまわり,jmdict_mismatch,jmdict has: ひとまわり; generated: いちまわり; wago reading for 1,ひとまわり
-2800530,回り,まわり,round;turn,2,二,二回り,にまわり,,generated,,にまわり
+2800530,回り,まわり,round;turn,2,二,二回り,にまわり,,generated,Tofugu counter list; Open JTalk counter rules,ふたまわり
 2800530,回り,まわり,round;turn,3,三,三回り,さんまわり,,generated,,さんまわり
 2800530,回り,まわり,round;turn,4,四,四回り,よんまわり,,generated,,よんまわり
 2800530,回り,まわり,round;turn,5,五,五回り,ごまわり,,generated,,ごまわり
@@ -1276,8 +1276,8 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1335730,重,え,-fold;-ply,10,十,十重,じゅうえ,とえ,jmdict_mismatch,jmdict has: とえ; generated: じゅうえ; wago reading,とえ
 1335730,重,え,-fold;-ply,何,何,何重,なんえ,,generated,wago reading for 重(え); uncertain,いくえ
 1335810,重ね,かさね,counter for things that are stacked; piled up (or layered; etc.),1,一,一重ね,いっかさね,ひとかさね,jmdict_mismatch,jmdict has: ひとかさね; generated: いっかさね; wago reading for 1,ひとかさね
-1335810,重ね,かさね,counter for things that are stacked; piled up (or layered; etc.),2,二,二重ね,にかさね,,generated,,にかさね
-1335810,重ね,かさね,counter for things that are stacked; piled up (or layered; etc.),3,三,三重ね,さんかさね,,generated,,さんかさね
+1335810,重ね,かさね,counter for things that are stacked; piled up (or layered; etc.),2,二,二重ね,にかさね,,generated,Tofugu counter list; Kotobank (Daijisen): 重ね follows native numerals,ふたかさね
+1335810,重ね,かさね,counter for things that are stacked; piled up (or layered; etc.),3,三,三重ね,さんかさね,,generated,Tofugu counter list; Kotobank (Daijisen): 重ね follows native numerals,みかさね
 1335810,重ね,かさね,counter for things that are stacked; piled up (or layered; etc.),4,四,四重ね,よんかさね,,generated,,よんかさね
 1335810,重ね,かさね,counter for things that are stacked; piled up (or layered; etc.),5,五,五重ね,ごかさね,,generated,,ごかさね
 1335810,重ね,かさね,counter for things that are stacked; piled up (or layered; etc.),6,六,六重ね,ろっかさね,,generated,,ろっかさね
@@ -1287,7 +1287,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1335810,重ね,かさね,counter for things that are stacked; piled up (or layered; etc.),10,十,十重ね,じゅっかさね,,generated,,じゅっかさね
 1335810,重ね,かさね,counter for things that are stacked; piled up (or layered; etc.),何,何,何重ね,なんかさね,,generated,,なんかさね
 1379650,盛り,もり,serving (of food);helping,1,一,一盛り,いちもり,ひとさかり/ひともり,jmdict_mismatch,jmdict has: ひとさかり/ひともり; generated: いちもり; wago reading for 1,ひともり
-1379650,盛り,もり,serving (of food);helping,2,二,二盛り,にもり,,generated,,にもり
+1379650,盛り,もり,serving (of food);helping,2,二,二盛り,にもり,,generated,Tofugu counter list,ふたもり
 1379650,盛り,もり,serving (of food);helping,3,三,三盛り,さんもり,,generated,,さんもり
 1379650,盛り,もり,serving (of food);helping,4,四,四盛り,よんもり,,generated,,よんもり
 1379650,盛り,もり,serving (of food);helping,5,五,五盛り,ごもり,,generated,,ごもり
@@ -1519,7 +1519,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1897060,投,とう,counter for throws (of a javelin; bowling ball; etc.),何,何,何投,なんとう,,generated,,なんとう
 1901390,敗,はい,counter for losses,1,一,一敗,いっぱい,いっぱい,jmdict_match,,いっぱい
 1901390,敗,はい,counter for losses,2,二,二敗,にはい,,generated,,にはい
-1901390,敗,はい,counter for losses,3,三,三敗,さんばい,,generated,,さんばい
+1901390,敗,はい,counter for losses,3,三,三敗,さんばい,,generated,Wikipedia 助数詞 3敗 さんぱい; Open JTalk counter rules,さんぱい
 1901390,敗,はい,counter for losses,4,四,四敗,よんはい,,generated,,よんはい
 1901390,敗,はい,counter for losses,5,五,五敗,ごはい,,generated,,ごはい
 1901390,敗,はい,counter for losses,6,六,六敗,ろっぱい,,generated,,ろっぱい
@@ -1527,7 +1527,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1901390,敗,はい,counter for losses,8,八,八敗,はっぱい,,generated,,はっぱい
 1901390,敗,はい,counter for losses,9,九,九敗,きゅうはい,,generated,,きゅうはい
 1901390,敗,はい,counter for losses,10,十,十敗,じゅっぱい,,generated,,じゅっぱい
-1901390,敗,はい,counter for losses,何,何,何敗,なんばい,,generated,,なんばい
+1901390,敗,はい,counter for losses,何,何,何敗,なんばい,,generated,Open JTalk counter rules,なんぱい
 1919550,泊,はく,counter for nights of a stay,1,一,一泊,いっぱく,いっぱく,jmdict_match,,いっぱく
 1919550,泊,はく,counter for nights of a stay,2,二,二泊,にはく,,generated,,にはく
 1919550,泊,はく,counter for nights of a stay,3,三,三泊,さんばく,,generated,半濁音化: h→p not rendaku h→b,さんぱく
@@ -1795,12 +1795,12 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2098280,時限目,じげんめ,nth period (e.g. nth class in school day),1,一,一時限目,いちじげんめ,,generated,,いちじげんめ
 2098280,時限目,じげんめ,nth period (e.g. nth class in school day),2,二,二時限目,にじげんめ,,generated,,にじげんめ
 2098280,時限目,じげんめ,nth period (e.g. nth class in school day),3,三,三時限目,さんじげんめ,,generated,,さんじげんめ
-2098280,時限目,じげんめ,nth period (e.g. nth class in school day),4,四,四時限目,よんじげんめ,,generated,,よんじげんめ
+2098280,時限目,じげんめ,nth period (e.g. nth class in school day),4,四,四時限目,よんじげんめ,,generated,Open JTalk counter rules,よじげんめ
 2098280,時限目,じげんめ,nth period (e.g. nth class in school day),5,五,五時限目,ごじげんめ,,generated,,ごじげんめ
 2098280,時限目,じげんめ,nth period (e.g. nth class in school day),6,六,六時限目,ろくじげんめ,,generated,,ろくじげんめ
 2098280,時限目,じげんめ,nth period (e.g. nth class in school day),7,七,七時限目,ななじげんめ,,generated,,ななじげんめ
 2098280,時限目,じげんめ,nth period (e.g. nth class in school day),8,八,八時限目,はちじげんめ,,generated,,はちじげんめ
-2098280,時限目,じげんめ,nth period (e.g. nth class in school day),9,九,九時限目,きゅうじげんめ,,generated,,きゅうじげんめ
+2098280,時限目,じげんめ,nth period (e.g. nth class in school day),9,九,九時限目,きゅうじげんめ,,generated,Open JTalk counter rules,くじげんめ
 2098280,時限目,じげんめ,nth period (e.g. nth class in school day),10,十,十時限目,じゅうじげんめ,,generated,,じゅうじげんめ
 2098280,時限目,じげんめ,nth period (e.g. nth class in school day),何,何,何時限目,なんじげんめ,,generated,,なんじげんめ
 2100260,顆,か,counter for grains and small spheres,1,一,一顆,いっか,,generated,,いっか
@@ -1825,16 +1825,16 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2100460,話,わ,counter for stories; episodes of TV series; etc.,9,九,九話,きゅうわ,,generated,,きゅうわ
 2100460,話,わ,counter for stories; episodes of TV series; etc.,10,十,十話,じゅうわ,,generated,,じゅうわ
 2100460,話,わ,counter for stories; episodes of TV series; etc.,何,何,何話,なんわ,,generated,,なんわ
-2108240,重,じゅう,-fold;-ply,1,一,一重,いちじゅう,ひとえ,jmdict_mismatch,jmdict has: ひとえ; generated: いちじゅう; 一重=ひとえ,ひとえ
+2108240,重,じゅう,-fold;-ply,1,一,一重,いちじゅう,ひとえ,jmdict_mismatch,jmdict has: ひとえ; generated: いちじゅう; benricho.org counter table; Kotobank (Nihon Kokugo Daijiten) 一重; え readings belong to the counter え,いちじゅう
 2108240,重,じゅう,-fold;-ply,2,二,二重,にじゅう,にじゅう/ふたえ,jmdict_match,,にじゅう
 2108240,重,じゅう,-fold;-ply,3,三,三重,さんじゅう,さんじゅう/みえ,jmdict_match,,さんじゅう
 2108240,重,じゅう,-fold;-ply,4,四,四重,よんじゅう,しじゅう,jmdict_mismatch,jmdict has: しじゅう; generated: よんじゅう; 四重=しじゅう,しじゅう
 2108240,重,じゅう,-fold;-ply,5,五,五重,ごじゅう,いつえ/ごじゅう,jmdict_match,,ごじゅう
 2108240,重,じゅう,-fold;-ply,6,六,六重,ろくじゅう,,generated,,ろくじゅう
-2108240,重,じゅう,-fold;-ply,7,七,七重,ななじゅう,ななえ,jmdict_mismatch,jmdict has: ななえ; generated: ななじゅう; 七重=ななえ,ななえ
-2108240,重,じゅう,-fold;-ply,8,八,八重,はちじゅう,やえ,jmdict_mismatch,jmdict has: やえ; generated: はちじゅう; 八重=やえ,やえ
-2108240,重,じゅう,-fold;-ply,9,九,九重,きゅうじゅう,ここのえ/きゅうちょう/くじゅう,jmdict_mismatch,jmdict has: ここのえ/きゅうちょう/くじゅう; generated: きゅうじゅう; 九重=ここのえ,ここのえ
-2108240,重,じゅう,-fold;-ply,10,十,十重,じゅうじゅう,とえ,jmdict_mismatch,jmdict has: とえ; generated: じゅうじゅう; 十重=とえ,とえ
+2108240,重,じゅう,-fold;-ply,7,七,七重,ななじゅう,ななえ,jmdict_mismatch,jmdict has: ななえ; generated: ななじゅう; benricho.org counter table; え readings belong to the counter え,ななじゅう
+2108240,重,じゅう,-fold;-ply,8,八,八重,はちじゅう,やえ,jmdict_mismatch,jmdict has: やえ; generated: はちじゅう; benricho.org counter table; え readings belong to the counter え,はちじゅう
+2108240,重,じゅう,-fold;-ply,9,九,九重,きゅうじゅう,ここのえ/きゅうちょう/くじゅう,jmdict_mismatch,jmdict has: ここのえ/きゅうちょう/くじゅう; generated: きゅうじゅう; benricho.org counter table; Kotobank (Nihon Kokugo Daijiten) 九重; え readings belong to the counter え,きゅうじゅう
+2108240,重,じゅう,-fold;-ply,10,十,十重,じゅうじゅう,とえ,jmdict_mismatch,jmdict has: とえ; generated: じゅうじゅう; Wiktionary Appendix:Japanese counters; Kotobank (Nihon Kokugo Daijiten) 十重 じゅうじゅう; え readings belong to the counter え,じゅうじゅう
 2108240,重,じゅう,-fold;-ply,何,何,何重,なんじゅう,,generated,,なんじゅう
 2145410,間,けん,counter used to number the gaps between pillars,1,一,一間,いっけん,いっけん/ひとま,jmdict_match,,いっけん
 2145410,間,けん,counter used to number the gaps between pillars,2,二,二間,にけん,ふたま/にけん,jmdict_match,,にけん
@@ -1981,7 +1981,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2220370,年,とせ,counter for years,何,何,何年,なんとせ,なんねん,jmdict_mismatch,jmdict has: なんねん; generated: なんとせ; wago いくとせ,いくとせ
 2236150,拍,はく,beat,1,一,一拍,いっぱく,いっぱく,jmdict_match,,いっぱく
 2236150,拍,はく,beat,2,二,二拍,にはく,,generated,,にはく
-2236150,拍,はく,beat,3,三,三拍,さんばく,,generated,,さんばく
+2236150,拍,はく,beat,3,三,三拍,さんばく,,generated,Open JTalk counter rules,さんぱく
 2236150,拍,はく,beat,4,四,四拍,よんはく,,generated,,よんはく
 2236150,拍,はく,beat,5,五,五拍,ごはく,,generated,,ごはく
 2236150,拍,はく,beat,6,六,六拍,ろっぱく,,generated,,ろっぱく
@@ -1989,7 +1989,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2236150,拍,はく,beat,8,八,八拍,はっぱく,,generated,,はっぱく
 2236150,拍,はく,beat,9,九,九拍,きゅうはく,,generated,,きゅうはく
 2236150,拍,はく,beat,10,十,十拍,じゅっぱく,,generated,,じゅっぱく
-2236150,拍,はく,beat,何,何,何拍,なんばく,,generated,,なんばく
+2236150,拍,はく,beat,何,何,何拍,なんばく,,generated,Open JTalk counter rules,なんぱく
 2243700,咫,あた,distance between outstretched thumb and middle finger (approx. 18 cm),1,一,一咫,いちあた,,generated,,いちあた
 2243700,咫,あた,distance between outstretched thumb and middle finger (approx. 18 cm),2,二,二咫,にあた,,generated,,にあた
 2243700,咫,あた,distance between outstretched thumb and middle finger (approx. 18 cm),3,三,三咫,さんあた,,generated,,さんあた
@@ -2035,13 +2035,13 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2248340,喉,こん,counter for fish,10,十,十喉,じゅっこん,,generated,,じゅっこん
 2248340,喉,こん,counter for fish,何,何,何喉,なんこん,,generated,,なんこん
 2248360,入,しお,counter for soakings (of fabric in a dye),1,一,一入,いっしお,ひとしお,jmdict_mismatch,jmdict has: ひとしお; generated: いっしお; wago reading for 1,ひとしお
-2248360,入,しお,counter for soakings (of fabric in a dye),2,二,二入,にしお,,generated,,にしお
+2248360,入,しお,counter for soakings (of fabric in a dye),2,二,二入,にしお,,generated,Kotobank (Daijisen) 一入 (再入 ふたしほ),ふたしお
 2248360,入,しお,counter for soakings (of fabric in a dye),3,三,三入,さんしお,,generated,,さんしお
 2248360,入,しお,counter for soakings (of fabric in a dye),4,四,四入,よんしお,,generated,,よんしお
 2248360,入,しお,counter for soakings (of fabric in a dye),5,五,五入,ごしお,,generated,,ごしお
 2248360,入,しお,counter for soakings (of fabric in a dye),6,六,六入,ろっしお,ろくにゅう,jmdict_mismatch,jmdict has: ろくにゅう; generated: ろっしお; 6 no sokuon before s; counter uses しお reading,ろくしお
 2248360,入,しお,counter for soakings (of fabric in a dye),7,七,七入,ななしお,,generated,,ななしお
-2248360,入,しお,counter for soakings (of fabric in a dye),8,八,八入,はっしお,,generated,,はっしお
+2248360,入,しお,counter for soakings (of fabric in a dye),8,八,八入,はっしお,,generated,Kotobank (Daijisen) 八入,やしお
 2248360,入,しお,counter for soakings (of fabric in a dye),9,九,九入,きゅうしお,,generated,,きゅうしお
 2248360,入,しお,counter for soakings (of fabric in a dye),10,十,十入,じゅっしお,,generated,,じゅっしお
 2248360,入,しお,counter for soakings (of fabric in a dye),何,何,何入,なんしお,,generated,,なんしお
@@ -2050,10 +2050,10 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2249290,荘,チャン,counter for games of mahjong,3,三,三荘,さんチャン,,generated,mahjong Chinese-derived reading; uncertain,サンチャン
 2249290,荘,チャン,counter for games of mahjong,4,四,四荘,よんチャン,,generated,mahjong Chinese-derived reading; uncertain,スーチャン
 2249290,荘,チャン,counter for games of mahjong,5,五,五荘,ごチャン,,generated,mahjong Chinese-derived reading; uncertain,ウーチャン
-2249290,荘,チャン,counter for games of mahjong,6,六,六荘,ろっチャン,,generated,mahjong Chinese-derived reading; uncertain,リューチャン
+2249290,荘,チャン,counter for games of mahjong,6,六,六荘,ろっチャン,,generated,Wikibooks 麻雀 tile table: mahjong 6 is ロー,ローチャン
 2249290,荘,チャン,counter for games of mahjong,7,七,七荘,ななチャン,,generated,mahjong Chinese-derived reading; uncertain,チーチャン
 2249290,荘,チャン,counter for games of mahjong,8,八,八荘,はっチャン,,generated,mahjong Chinese-derived reading; uncertain,パーチャン
-2249290,荘,チャン,counter for games of mahjong,9,九,九荘,きゅうチャン,,generated,mahjong Chinese-derived reading; uncertain,キューチャン
+2249290,荘,チャン,counter for games of mahjong,9,九,九荘,きゅうチャン,,generated,Wikibooks 麻雀 tile table: mahjong 9 is チュー,チューチャン
 2249290,荘,チャン,counter for games of mahjong,10,十,十荘,じゅっチャン,,generated,,じゅっチャン
 2249290,荘,チャン,counter for games of mahjong,何,何,何荘,なんチャン,,generated,,なんチャン
 2256490,葉,よう,counter for leaves; pieces of paper; etc.,1,一,一葉,いちよう,いちよう/ひとは,jmdict_match,,いちよう
@@ -2133,7 +2133,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2270390,行,こう,counter for banks,9,九,九行,きゅうこう,,generated,,きゅうこう
 2270390,行,こう,counter for banks,10,十,十行,じゅっこう,,generated,,じゅっこう
 2270390,行,こう,counter for banks,何,何,何行,なんこう,,generated,,なんこう
-2271620,口,く,counter for people or implements,1,一,一口,いっく,ひとくち,jmdict_mismatch,jmdict has: ひとくち; generated: いっく; wago reading,ひとくち
+2271620,口,く,counter for people or implements,1,一,一口,いっく,ひとくち,jmdict_mismatch,jmdict has: ひとくち; generated: いっく; Kotobank (Daijisen) 一口 いっく; ひとくち belongs to the counter くち,いっく
 2271620,口,く,counter for people or implements,2,二,二口,にく,,generated,,にく
 2271620,口,く,counter for people or implements,3,三,三口,さんく,,generated,,さんく
 2271620,口,く,counter for people or implements,4,四,四口,よんく,,generated,,よんく
@@ -2188,7 +2188,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2412230,足,そく,counter for pairs of socks; shoes; etc.,9,九,九足,きゅうそく,,generated,,きゅうそく
 2412230,足,そく,counter for pairs of socks; shoes; etc.,10,十,十足,じゅっそく,,generated,,じゅっそく
 2412230,足,そく,counter for pairs of socks; shoes; etc.,何,何,何足,なんそく,,generated,,なんそく
-2414730,梱,こり,wrapped package;bale,1,一,一梱,いっこり,,generated,,いっこり
+2414730,梱,こり,wrapped package;bale,1,一,一梱,いっこり,,generated,JapanKnowledge 数え方 column (行李ひと梱),ひとこり
 2414730,梱,こり,wrapped package;bale,2,二,二梱,にこり,,generated,,にこり
 2414730,梱,こり,wrapped package;bale,3,三,三梱,さんこり,,generated,,さんこり
 2414730,梱,こり,wrapped package;bale,4,四,四梱,よんこり,,generated,,よんこり
@@ -2211,7 +2211,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2423290,荷,か,counter for loads (that can be carried on one's shoulders),10,十,十荷,じゅっか,,generated,,じゅっか
 2423290,荷,か,counter for loads (that can be carried on one's shoulders),何,何,何荷,なんか,,generated,,なんか
 2423450,差し,さし,counter for traditional dance songs,1,一,一差し,いっさし,ひとさし,jmdict_mismatch,jmdict has: ひとさし; generated: いっさし; wago reading for 1,ひとさし
-2423450,差し,さし,counter for traditional dance songs,2,二,二差し,にさし,,generated,,にさし
+2423450,差し,さし,counter for traditional dance songs,2,二,二差し,にさし,,generated,Open JTalk counter rules,ふたさし
 2423450,差し,さし,counter for traditional dance songs,3,三,三差し,さんさし,,generated,,さんさし
 2423450,差し,さし,counter for traditional dance songs,4,四,四差し,よんさし,,generated,,よんさし
 2423450,差し,さし,counter for traditional dance songs,5,五,五差し,ごさし,,generated,,ごさし
@@ -2278,18 +2278,18 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2433210,錘,すい,counter for spindles,何,何,何錘,なんすい,,generated,,なんすい
 2452350,片,へん,counter for scraps; fragments; petals; etc.,1,一,一片,いっぺん,いっぺん/ひとひら,jmdict_match,,いっぺん
 2452350,片,へん,counter for scraps; fragments; petals; etc.,2,二,二片,にへん,,generated,,にへん
-2452350,片,へん,counter for scraps; fragments; petals; etc.,3,三,三片,さんべん,,generated,,さんべん
-2452350,片,へん,counter for scraps; fragments; petals; etc.,4,四,四片,よんへん,,generated,,よんへん
+2452350,片,へん,counter for scraps; fragments; petals; etc.,3,三,三片,さんべん,,generated,benricho.org counter table; Open JTalk counter rules,さんぺん
+2452350,片,へん,counter for scraps; fragments; petals; etc.,4,四,四片,よんへん,,generated,benricho.org counter table; Open JTalk counter rules,よんぺん
 2452350,片,へん,counter for scraps; fragments; petals; etc.,5,五,五片,ごへん,,generated,,ごへん
 2452350,片,へん,counter for scraps; fragments; petals; etc.,6,六,六片,ろっぺん,,generated,,ろっぺん
 2452350,片,へん,counter for scraps; fragments; petals; etc.,7,七,七片,ななへん,,generated,,ななへん
 2452350,片,へん,counter for scraps; fragments; petals; etc.,8,八,八片,はっぺん,,generated,,はっぺん
 2452350,片,へん,counter for scraps; fragments; petals; etc.,9,九,九片,きゅうへん,,generated,,きゅうへん
 2452350,片,へん,counter for scraps; fragments; petals; etc.,10,十,十片,じゅっぺん,,generated,,じゅっぺん
-2452350,片,へん,counter for scraps; fragments; petals; etc.,何,何,何片,なんべん,,generated,,なんべん
+2452350,片,へん,counter for scraps; fragments; petals; etc.,何,何,何片,なんべん,,generated,Open JTalk counter rules,なんぺん
 2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),1,一,一片,いっぴら,いっぺん/ひとひら,jmdict_mismatch,jmdict has: いっぺん/ひとひら; generated: いっぴら; wago reading for 1,ひとひら
-2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),2,二,二片,にひら,,generated,,にひら
-2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),3,三,三片,さんびら,,generated,,さんびら
+2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),2,二,二片,にひら,,generated,benricho.org counter table; Tofugu counter list,ふたひら
+2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),3,三,三片,さんびら,,generated,benricho.org counter table,さんひら
 2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),4,四,四片,よんひら,,generated,,よんひら
 2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),5,五,五片,ごひら,,generated,,ごひら
 2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),6,六,六片,ろっぴら,,generated,,ろっぴら
@@ -2297,7 +2297,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),8,八,八片,はっぴら,,generated,,はっぴら
 2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),9,九,九片,きゅうひら,,generated,,きゅうひら
 2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),10,十,十片,じゅっぴら,,generated,,じゅっぴら
-2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),何,何,何片,なんびら,,generated,,なんびら
+2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),何,何,何片,なんびら,,generated,3 is さんひら in benricho.org counter table; Open JTalk changes 3 and 何 alike,なんひら
 2516940,騎,き,counter for horsemen,1,一,一騎,いっき,いっき,jmdict_match,,いっき
 2516940,騎,き,counter for horsemen,2,二,二騎,にき,,generated,,にき
 2516940,騎,き,counter for horsemen,3,三,三騎,さんき,,generated,,さんき
@@ -2433,12 +2433,12 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),1,一,一幅,いちの,いっぷく/ひとはば/ひとの,jmdict_mismatch,jmdict has: いっぷく/ひとはば/ひとの; generated: いちの; wago reading for 1,ひとの
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),2,二,二幅,にの,ふたの,jmdict_mismatch,jmdict has: ふたの; generated: にの; wago reading for 2,ふたの
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),3,三,三幅,さんの,,generated,,さんの
-2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),4,四,四幅,よんの,,generated,,よんの
-2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),5,五,五幅,ごの,,generated,,ごの
-2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),6,六,六幅,ろくの,,generated,,ろくの
+2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),4,四,四幅,よんの,,generated,Kotobank (Daijisen) 四幅,よの
+2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),5,五,五幅,ごの,,generated,Kotobank (Daijisen) 五幅布団 いつのぶとん,いつの
+2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),6,六,六幅,ろくの,,generated,Kotobank (Nihon Kokugo Daijiten) 幅: の follows native numerals,むの
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),7,七,七幅,ななの,,generated,,ななの
-2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),8,八,八幅,はちの,,generated,,はちの
-2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),9,九,九幅,きゅうの,,generated,,きゅうの
+2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),8,八,八幅,はちの,,generated,Kotobank (Nihon Kokugo Daijiten) 幅: の follows native numerals,やの
+2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),9,九,九幅,きゅうの,,generated,Kotobank (Nihon Kokugo Daijiten) 幅: の follows native numerals,ここのの
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),10,十,十幅,じゅうの,,generated,,じゅうの
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),何,何,何幅,なんの,,generated,,なんの
 2671700,幅,ふく,counter for scrolls,1,一,一幅,いっぷく,いっぷく/ひとはば/ひとの,jmdict_match,,いっぷく
@@ -2454,7 +2454,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2671700,幅,ふく,counter for scrolls,何,何,何幅,なんぶく,,generated,,なんぶく
 2703290,符,ふ,fu;unit used in calculation of a hand's score,1,一,一符,いっぷ,,generated,,いっぷ
 2703290,符,ふ,fu;unit used in calculation of a hand's score,2,二,二符,にふ,,generated,,にふ
-2703290,符,ふ,fu;unit used in calculation of a hand's score,3,三,三符,さんぶ,,generated,,さんぶ
+2703290,符,ふ,fu;unit used in calculation of a hand's score,3,三,三符,さんぶ,,generated,Wikipedia Japanese counter word: f-row takes ぷ after 3 and 何,さんぷ
 2703290,符,ふ,fu;unit used in calculation of a hand's score,4,四,四符,よんふ,,generated,,よんふ
 2703290,符,ふ,fu;unit used in calculation of a hand's score,5,五,五符,ごふ,,generated,,ごふ
 2703290,符,ふ,fu;unit used in calculation of a hand's score,6,六,六符,ろっぷ,,generated,,ろっぷ
@@ -2462,7 +2462,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2703290,符,ふ,fu;unit used in calculation of a hand's score,8,八,八符,はっぷ,,generated,,はっぷ
 2703290,符,ふ,fu;unit used in calculation of a hand's score,9,九,九符,きゅうふ,,generated,,きゅうふ
 2703290,符,ふ,fu;unit used in calculation of a hand's score,10,十,十符,じゅっぷ,,generated,,じゅっぷ
-2703290,符,ふ,fu;unit used in calculation of a hand's score,何,何,何符,なんぶ,,generated,,なんぶ
+2703290,符,ふ,fu;unit used in calculation of a hand's score,何,何,何符,なんぶ,,generated,Wikipedia Japanese counter word: f-row takes ぷ after 3 and 何,なんぷ
 2707020,袋,たい,counter for things inside a bag,1,一,一袋,いったい,ひとふくろ,jmdict_mismatch,jmdict has: ひとふくろ; generated: いったい; JMdict ひとふくろ uses ふくろ reading; uncertain,いったい
 2707020,袋,たい,counter for things inside a bag,2,二,二袋,にたい,,generated,,にたい
 2707020,袋,たい,counter for things inside a bag,3,三,三袋,さんたい,,generated,,さんたい
@@ -2507,9 +2507,9 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2731030,択,たく,counter for choices; options; etc.,9,九,九択,きゅうたく,,generated,,きゅうたく
 2731030,択,たく,counter for choices; options; etc.,10,十,十択,じゅったく,,generated,,じゅったく
 2731030,択,たく,counter for choices; options; etc.,何,何,何択,なんたく,,generated,,なんたく
-2735690,種,くさ,counter for varieties,1,一,一種,いっくさ,いっしゅ,jmdict_mismatch,jmdict has: いっしゅ; generated: いっくさ; JMdict uses しゅ; counter uses くさ,いっくさ
+2735690,種,くさ,counter for varieties,1,一,一種,いっくさ,いっしゅ,jmdict_mismatch,jmdict has: いっしゅ; generated: いっくさ; Kotobank (Daijisen) 一種 ひとくさ,ひとくさ
 2735690,種,くさ,counter for varieties,2,二,二種,にくさ,にしゅ,jmdict_mismatch,jmdict has: にしゅ; generated: にくさ; JMdict uses しゅ; counter uses くさ,にくさ
-2735690,種,くさ,counter for varieties,3,三,三種,さんくさ,さんしゅ,jmdict_mismatch,jmdict has: さんしゅ; generated: さんくさ; JMdict uses しゅ; counter uses くさ,さんくさ
+2735690,種,くさ,counter for varieties,3,三,三種,さんくさ,さんしゅ,jmdict_mismatch,jmdict has: さんしゅ; generated: さんくさ; Kotobank (Daijisen) 三種 みくさ,みくさ
 2735690,種,くさ,counter for varieties,4,四,四種,よんくさ,よんしゅ/ししゅ,jmdict_mismatch,jmdict has: よんしゅ/ししゅ; generated: よんくさ; JMdict uses しゅ; counter uses くさ,よんくさ
 2735690,種,くさ,counter for varieties,5,五,五種,ごくさ,,generated,,ごくさ
 2735690,種,くさ,counter for varieties,6,六,六種,ろっくさ,ろくしゅ,jmdict_mismatch,jmdict has: ろくしゅ; generated: ろっくさ; JMdict uses しゅ; counter uses くさ,ろっくさ
@@ -2628,37 +2628,37 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2833260,翻,ハン,han;fan;unit that doubles the score of a hand,9,九,九翻,きゅうハン,,generated,mahjong Chinese-derived reading; uncertain,キューハン
 2833260,翻,ハン,han;fan;unit that doubles the score of a hand,10,十,十翻,じゅっパン,,generated,,じゅっパン
 2833260,翻,ハン,han;fan;unit that doubles the score of a hand,何,何,何翻,なんバン,,generated,mahjong Chinese-derived reading; uncertain,なんハン
-2833465,萬,ワン,counter for character tiles,1,一,一萬,いちワン,,generated,,いちワン
-2833465,萬,ワン,counter for character tiles,2,二,二萬,にワン,,generated,,にワン
-2833465,萬,ワン,counter for character tiles,3,三,三萬,さんワン,,generated,,さんワン
-2833465,萬,ワン,counter for character tiles,4,四,四萬,よんワン,,generated,,よんワン
-2833465,萬,ワン,counter for character tiles,5,五,五萬,ごワン,,generated,,ごワン
-2833465,萬,ワン,counter for character tiles,6,六,六萬,ろくワン,,generated,,ろくワン
-2833465,萬,ワン,counter for character tiles,7,七,七萬,ななワン,,generated,,ななワン
-2833465,萬,ワン,counter for character tiles,8,八,八萬,はちワン,,generated,,はちワン
-2833465,萬,ワン,counter for character tiles,9,九,九萬,きゅうワン,,generated,,きゅうワン
+2833465,萬,ワン,counter for character tiles,1,一,一萬,いちワン,,generated,Wikibooks 麻雀 tile table,イーワン
+2833465,萬,ワン,counter for character tiles,2,二,二萬,にワン,,generated,Wikibooks 麻雀 tile table,リャンワン
+2833465,萬,ワン,counter for character tiles,3,三,三萬,さんワン,,generated,Wikibooks 麻雀 tile table,サンワン
+2833465,萬,ワン,counter for character tiles,4,四,四萬,よんワン,,generated,Wikibooks 麻雀 tile table,スーワン
+2833465,萬,ワン,counter for character tiles,5,五,五萬,ごワン,,generated,Wikibooks 麻雀 tile table,ウーワン
+2833465,萬,ワン,counter for character tiles,6,六,六萬,ろくワン,,generated,Wikibooks 麻雀 tile table,ローワン
+2833465,萬,ワン,counter for character tiles,7,七,七萬,ななワン,,generated,Wikibooks 麻雀 tile table,チーワン
+2833465,萬,ワン,counter for character tiles,8,八,八萬,はちワン,,generated,Wikibooks 麻雀 tile table,パーワン
+2833465,萬,ワン,counter for character tiles,9,九,九萬,きゅうワン,,generated,Wikibooks 麻雀 tile table,チューワン
 2833465,萬,ワン,counter for character tiles,10,十,十萬,じゅうワン,,generated,,じゅうワン
 2833465,萬,ワン,counter for character tiles,何,何,何萬,なんワン,,generated,,なんワン
-2833466,索,ソー,counter for bamboo tiles,1,一,一索,いっソー,,generated,,いっソー
-2833466,索,ソー,counter for bamboo tiles,2,二,二索,にソー,,generated,,にソー
-2833466,索,ソー,counter for bamboo tiles,3,三,三索,さんソー,,generated,,さんソー
-2833466,索,ソー,counter for bamboo tiles,4,四,四索,よんソー,,generated,,よんソー
-2833466,索,ソー,counter for bamboo tiles,5,五,五索,ごソー,,generated,,ごソー
-2833466,索,ソー,counter for bamboo tiles,6,六,六索,ろっソー,,generated,6 does not get sokuon before s-row,ろくソー
-2833466,索,ソー,counter for bamboo tiles,7,七,七索,ななソー,,generated,,ななソー
-2833466,索,ソー,counter for bamboo tiles,8,八,八索,はっソー,,generated,,はっソー
-2833466,索,ソー,counter for bamboo tiles,9,九,九索,きゅうソー,,generated,,きゅうソー
+2833466,索,ソー,counter for bamboo tiles,1,一,一索,いっソー,,generated,Wikibooks 麻雀 tile table,イーソー
+2833466,索,ソー,counter for bamboo tiles,2,二,二索,にソー,,generated,Wikibooks 麻雀 tile table,リャンソー
+2833466,索,ソー,counter for bamboo tiles,3,三,三索,さんソー,,generated,Wikibooks 麻雀 tile table,サンソー
+2833466,索,ソー,counter for bamboo tiles,4,四,四索,よんソー,,generated,Wikibooks 麻雀 tile table,スーソー
+2833466,索,ソー,counter for bamboo tiles,5,五,五索,ごソー,,generated,Wikibooks 麻雀 tile table,ウーソー
+2833466,索,ソー,counter for bamboo tiles,6,六,六索,ろっソー,,generated,Wikibooks 麻雀 tile table,ローソー
+2833466,索,ソー,counter for bamboo tiles,7,七,七索,ななソー,,generated,Wikibooks 麻雀 tile table,チーソー
+2833466,索,ソー,counter for bamboo tiles,8,八,八索,はっソー,,generated,Wikibooks 麻雀 tile table,パーソー
+2833466,索,ソー,counter for bamboo tiles,9,九,九索,きゅうソー,,generated,Wikibooks 麻雀 tile table,チューソー
 2833466,索,ソー,counter for bamboo tiles,10,十,十索,じゅっソー,,generated,,じゅっソー
 2833466,索,ソー,counter for bamboo tiles,何,何,何索,なんソー,,generated,,なんソー
-2833467,筒,ピン,counter for dot tiles,1,一,一筒,いっピン,,generated,,いっピン
-2833467,筒,ピン,counter for dot tiles,2,二,二筒,にピン,,generated,,にピン
-2833467,筒,ピン,counter for dot tiles,3,三,三筒,さんピン,,generated,,さんピン
-2833467,筒,ピン,counter for dot tiles,4,四,四筒,よんピン,,generated,,よんピン
-2833467,筒,ピン,counter for dot tiles,5,五,五筒,ごピン,,generated,,ごピン
-2833467,筒,ピン,counter for dot tiles,6,六,六筒,ろっピン,,generated,6 does not get sokuon before pure p-row,ろくピン
-2833467,筒,ピン,counter for dot tiles,7,七,七筒,ななピン,,generated,,ななピン
-2833467,筒,ピン,counter for dot tiles,8,八,八筒,はっピン,,generated,,はっピン
-2833467,筒,ピン,counter for dot tiles,9,九,九筒,きゅうピン,,generated,,きゅうピン
+2833467,筒,ピン,counter for dot tiles,1,一,一筒,いっピン,,generated,Wikibooks 麻雀 tile table,イーピン
+2833467,筒,ピン,counter for dot tiles,2,二,二筒,にピン,,generated,Wikibooks 麻雀 tile table,リャンピン
+2833467,筒,ピン,counter for dot tiles,3,三,三筒,さんピン,,generated,Wikibooks 麻雀 tile table,サンピン
+2833467,筒,ピン,counter for dot tiles,4,四,四筒,よんピン,,generated,Wikibooks 麻雀 tile table,スーピン
+2833467,筒,ピン,counter for dot tiles,5,五,五筒,ごピン,,generated,Wikibooks 麻雀 tile table,ウーピン
+2833467,筒,ピン,counter for dot tiles,6,六,六筒,ろっピン,,generated,Wikibooks 麻雀 tile table,ローピン
+2833467,筒,ピン,counter for dot tiles,7,七,七筒,ななピン,,generated,Wikibooks 麻雀 tile table,チーピン
+2833467,筒,ピン,counter for dot tiles,8,八,八筒,はっピン,,generated,Wikibooks 麻雀 tile table,パーピン
+2833467,筒,ピン,counter for dot tiles,9,九,九筒,きゅうピン,,generated,Wikibooks 麻雀 tile table,チューピン
 2833467,筒,ピン,counter for dot tiles,10,十,十筒,じゅっピン,,generated,,じゅっピン
 2833467,筒,ピン,counter for dot tiles,何,何,何筒,なんピン,,generated,,なんピン
 2836694,傑,けつ,the top (e.g. top ten);the best,1,一,一傑,いっけつ,,generated,,いっけつ
@@ -2749,8 +2749,8 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2843452,貼,ちょう,counter for doses of medicine; etc.,9,九,九貼,きゅうちょう,,generated,,きゅうちょう
 2843452,貼,ちょう,counter for doses of medicine; etc.,10,十,十貼,じゅっちょう,,generated,,じゅっちょう
 2843452,貼,ちょう,counter for doses of medicine; etc.,何,何,何貼,なんちょう,,generated,,なんちょう
-2844070,腰,こし,counter for swords; hakama; obi; etc. worn around the waist,1,一,一腰,いっこし,,generated,,いっこし
-2844070,腰,こし,counter for swords; hakama; obi; etc. worn around the waist,2,二,二腰,にこし,,generated,,にこし
+2844070,腰,こし,counter for swords; hakama; obi; etc. worn around the waist,1,一,一腰,いっこし,,generated,Kotobank (Daijisen) 一腰,ひとこし
+2844070,腰,こし,counter for swords; hakama; obi; etc. worn around the waist,2,二,二腰,にこし,,generated,Kotobank (Daijisen) 二腰,ふたこし
 2844070,腰,こし,counter for swords; hakama; obi; etc. worn around the waist,3,三,三腰,さんこし,,generated,,さんこし
 2844070,腰,こし,counter for swords; hakama; obi; etc. worn around the waist,4,四,四腰,よんこし,,generated,,よんこし
 2844070,腰,こし,counter for swords; hakama; obi; etc. worn around the waist,5,五,五腰,ごこし,,generated,,ごこし
@@ -2773,7 +2773,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2844102,旒,りゅう,counter for flags; banners; etc.,何,何,何旒,なんりゅう,,generated,,なんりゅう
 2844141,波,は,counter for waves (of a repeated occurrence),1,一,一波,いっぱ,,generated,,いっぱ
 2844141,波,は,counter for waves (of a repeated occurrence),2,二,二波,には,,generated,,には
-2844141,波,は,counter for waves (of a repeated occurrence),3,三,三波,さんば,,generated,,さんば
+2844141,波,は,counter for waves (of a repeated occurrence),3,三,三波,さんば,,generated,JMdict 第三波 だいさんぱ; benricho.org counter table,さんぱ
 2844141,波,は,counter for waves (of a repeated occurrence),4,四,四波,よんは,,generated,,よんは
 2844141,波,は,counter for waves (of a repeated occurrence),5,五,五波,ごは,,generated,,ごは
 2844141,波,は,counter for waves (of a repeated occurrence),6,六,六波,ろっぱ,,generated,,ろっぱ
@@ -2781,7 +2781,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2844141,波,は,counter for waves (of a repeated occurrence),8,八,八波,はっぱ,,generated,,はっぱ
 2844141,波,は,counter for waves (of a repeated occurrence),9,九,九波,きゅうは,,generated,,きゅうは
 2844141,波,は,counter for waves (of a repeated occurrence),10,十,十波,じゅっぱ,,generated,,じゅっぱ
-2844141,波,は,counter for waves (of a repeated occurrence),何,何,何波,なんば,,generated,,なんば
+2844141,波,は,counter for waves (of a repeated occurrence),何,何,何波,なんば,,generated,Open JTalk counter rules,なんぱ
 2844155,簾,れん,bamboo screen;rattan blind,1,一,一簾,いちれん,,generated,,いちれん
 2844155,簾,れん,bamboo screen;rattan blind,2,二,二簾,にれん,,generated,,にれん
 2844155,簾,れん,bamboo screen;rattan blind,3,三,三簾,さんれん,,generated,,さんれん
@@ -2872,15 +2872,15 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2859171,校時,こうじ,counter for periods in a school day,何,何,何校時,なんこうじ,,generated,,なんこうじ
 2859250,包,ほう,counter for packaged goods (esp. powdered medicine),1,一,一包,いっぽう,,generated,,いっぽう
 2859250,包,ほう,counter for packaged goods (esp. powdered medicine),2,二,二包,にほう,,generated,,にほう
-2859250,包,ほう,counter for packaged goods (esp. powdered medicine),3,三,三包,さんぼう,,generated,,さんぼう
-2859250,包,ほう,counter for packaged goods (esp. powdered medicine),4,四,四包,よんほう,,generated,,よんほう
+2859250,包,ほう,counter for packaged goods (esp. powdered medicine),3,三,三包,さんぼう,,generated,benricho.org counter table,さんぽう
+2859250,包,ほう,counter for packaged goods (esp. powdered medicine),4,四,四包,よんほう,,generated,benricho.org counter table,よんぽう
 2859250,包,ほう,counter for packaged goods (esp. powdered medicine),5,五,五包,ごほう,,generated,,ごほう
 2859250,包,ほう,counter for packaged goods (esp. powdered medicine),6,六,六包,ろっぽう,,generated,,ろっぽう
 2859250,包,ほう,counter for packaged goods (esp. powdered medicine),7,七,七包,ななほう,,generated,,ななほう
 2859250,包,ほう,counter for packaged goods (esp. powdered medicine),8,八,八包,はっぽう,,generated,,はっぽう
 2859250,包,ほう,counter for packaged goods (esp. powdered medicine),9,九,九包,きゅうほう,,generated,,きゅうほう
 2859250,包,ほう,counter for packaged goods (esp. powdered medicine),10,十,十包,じゅっぽう,,generated,,じゅっぽう
-2859250,包,ほう,counter for packaged goods (esp. powdered medicine),何,何,何包,なんぼう,,generated,,なんぼう
+2859250,包,ほう,counter for packaged goods (esp. powdered medicine),何,何,何包,なんぼう,,generated,3 is さんぽう in benricho.org counter table; Open JTalk changes 3 and 何 alike,なんぽう
 2863257,筒,とう,counter for injection ampoules,1,一,一筒,いっとう,,generated,,いっとう
 2863257,筒,とう,counter for injection ampoules,2,二,二筒,にとう,,generated,,にとう
 2863257,筒,とう,counter for injection ampoules,3,三,三筒,さんとう,,generated,,さんとう
