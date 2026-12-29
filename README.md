@@ -21,7 +21,7 @@ KanjiVG, WordNet, Waller/JPDB, and others). See
 
 ## Counter readings methodology
 
-264 counters were extracted from JMdict entries tagged with the "ctr" part-of-speech. For each counter, readings for numbers 1–10 and 何 were generated using phonological rules, then verified in two passes.
+264 counters were extracted from JMdict entries tagged with the "ctr" part-of-speech. For each counter, readings for numbers 1–10 and 何 were generated using phonological rules, then checked in three passes.
 
 ### Generation (pass 1)
 
@@ -43,7 +43,20 @@ All 2,904 readings were reviewed in 7 batches of ~30 counters each, checking:
 - Wago (native Japanese) numeral usage for counters that require it (e.g. 人: ひとり/ふたり, 日: ついたち/ふつか)
 - Irregular readings for specialized counters (mahjong, traditional units)
 
-11 additional corrections were made in this pass (0.38% error rate from pass 1).
+11 additional corrections were made in this pass.
+
+### Source check (pass 3)
+
+The first two passes relied on rules and judgement and still left wrong readings. In this pass every row was read again, and a reading was changed only where a published source supports the new one. 154 readings and 3 counter headings changed, in 165 rows across 59 counters. The source is named in the row's `notes`.
+
+What was wrong:
+
+- **h-row counters after 3 and 何** that take p, not b: 波, 発, 敗, 拍, 版, 服, 編, 片, 品, 包, 符, 分間 (さんぱつ, not さんばつ)
+- **Native numerals for 1 and 2** (and higher where attested) with native counters: 切れ, 口, 株, 玉, 筋, 山, 針, 棟, 幕, 柱 and others (ふたきれ, not にきれ)
+- **Headings** that gave the noun's reading instead of the counter's: 俵 is ひょう, 冠 is かん, 翼 is よく
+- **Mahjong suits** 萬, 索, 筒 for 1-9 (イー, リャン, サン)
+
+Sources: JMdict; the counter tables of [benricho.org](https://www.benricho.org/kazu/kids/hatsuon.html) and [Tofugu](https://www.tofugu.com/japanese/japanese-counters-list/); Daijisen and Nihon Kokugo Daijiten on [Kotobank](https://kotobank.jp/); the [Open JTalk](https://github.com/r9y9/open_jtalk) digit rules; Wikipedia 助数詞; the Wikibooks 麻雀 tile table; and the JapanKnowledge 数え方 column. Where a source accepts two readings and the table already had one of them, the row was left as it was. A few rare counters (刎, 緡, 咫, 牌 and others) had no usable source and are unchanged, so their readings are still unconfirmed.
 
 ### CSV columns
 
