@@ -7,7 +7,7 @@ Pre-built dictionary assets for the Jiten app.
 - **dictionary.db** — download from [Releases](https://github.com/TraderSamwise/jiten-data/releases)
 - **[jlpt-words.csv](jlpt-words.csv)** — JLPT word classifications for all 22,575 common JMdict entries (Waller + audit + frequency). See [jlpt-words-README.md](jlpt-words-README.md) for methodology.
 - **jlpt-audit-\*.csv** — audit override records with per-word reasoning. These are the provenance trail for corrections to Waller's JLPT classifications.
-- **[counter-readings.csv](counter-readings.csv)** — verified counter word readings for 264 Japanese counters × 11 numbers (1–10 + 何) = 2,904 readings. See methodology below.
+- **[counter-readings.csv](counter-readings.csv)** — verified counter word readings for 279 Japanese counters and the numbers 1–10 and 何, 3,068 readings. See methodology below.
 - **[noun-counter-mappings.csv](noun-counter-mappings.csv)** — maps 1,015 common Waller-set nouns to their appropriate counters (1,091 mappings across 88 counters). See methodology below.
 
 ## License
@@ -21,7 +21,7 @@ KanjiVG, WordNet, Waller/JPDB, and others). See
 
 ## Counter readings methodology
 
-264 counters were extracted from JMdict entries tagged with the "ctr" part-of-speech. For each counter, readings for numbers 1–10 and 何 were generated using phonological rules, then checked in three passes.
+264 counters were extracted from JMdict entries tagged with the "ctr" part-of-speech. Fifteen more were added later, see "Added counters". For each of the 264, readings for numbers 1–10 and 何 were generated using phonological rules, then checked in three passes.
 
 ### Generation (pass 1)
 
@@ -36,7 +36,7 @@ Generated readings were cross-referenced against JMdict's counted-form entries. 
 
 ### Manual audit (pass 2)
 
-All 2,904 readings were reviewed in 7 batches of ~30 counters each, checking:
+All 2,904 readings of that time were reviewed in 7 batches of ~30 counters each, checking:
 
 - Sokuon rules (especially the 6-before-s/t/p restriction)
 - Rendaku and half-voicing rules
@@ -59,6 +59,16 @@ What was wrong:
 Sources: JMdict; the counter tables of [benricho.org](https://www.benricho.org/kazu/kids/hatsuon.html) and [Tofugu](https://www.tofugu.com/japanese/japanese-counters-list/); Daijisen and Nihon Kokugo Daijiten on [Kotobank](https://kotobank.jp/); the [Open JTalk](https://github.com/r9y9/open_jtalk) digit rules; Wikipedia 助数詞; the Wikibooks 麻雀 tile table; the Wiktionary appendix [Japanese counters](https://en.wiktionary.org/wiki/Appendix:Japanese_counters); and the JapanKnowledge 数え方 column. Where a source accepts two readings and the table already had one of them, the row was left as it was. A few rare counters (刎, 緡, 咫, 牌 and others) had no usable source and are unchanged, so their readings are still unconfirmed.
 
 One row is known to be wrong and is still unchanged. 二手 as a move in go or shogi says ふたて and should say にて. The Jiten app takes the furigana for 二手 from this column, and in everyday text the word is ふたて, as in 二手に分かれる.
+
+### Added counters
+
+JMdict tags some of the commonest counters as plain nouns or suffixes, not as "ctr", so the extraction missed them. Fifteen were added by hand: 円, 曲, 月 (がつ), 行 (ぎょう), 字, 時間, 週, 週間, 世紀, 秒, 分, 文字, 割, 時 and 番.
+
+- Every reading has a published source. It is JMdict where `jmdict_readings` contains the reading, and is named in `notes` otherwise.
+- Where two readings are normal, the row follows the rest of the table: 七 is なな (七時間 is ななじかん), 四番 is よんばん and 十分 is じゅっぷん. 四円 is よえん, as benricho.org and Open JTalk have it; Wiktionary has よんえん.
+- 三文字 is さんもじ, as in Japanese Wikipedia. The Wiktionary appendix has みもじ.
+- 月 uses the JMdict number of つき, because JMdict has no entry for がつ.
+- 十文字 is left out. As a word it is じゅうもんじ, a cross, and the Jiten app would show じゅうもじ over it.
 
 ### CSV columns
 
@@ -83,7 +93,7 @@ One row is known to be wrong and is still unchanged. 二手 as a move in go or s
 
 ### Generation
 
-The 5,303 Waller-set nouns were split into 6 batches and each batch was classified against the full list of 264 counters. The prompt asked for only standard, natural counters — not generic fallbacks like つ.
+The 5,303 Waller-set nouns were split into 6 batches and each batch was classified against the 264 counters of that time. The prompt asked for only standard, natural counters — not generic fallbacks like つ.
 
 This produced 1,279 candidate mappings.
 
