@@ -496,7 +496,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1415580,卓,たく,counter for tables; desks; etc.,何,何,何卓,なんたく,,generated,,なんたく
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,1,一,一柱,いっぱしら,,generated,wago for deity counter,ひとはしら
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,2,二,二柱,にはしら,,generated,benricho.org counter table; Kotobank (Nihon Kokugo Daijiten) 二柱,ふたはしら
-1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,3,三,三柱,さんばしら,,generated,,さんばしら
+1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,3,三,三柱,さんばしら,,generated,benricho.org counter table; JMdict 三柱の神 (みはしらのかみ),みはしら
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,4,四,四柱,よんはしら,,generated,benricho.org counter table,よはしら
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,5,五,五柱,ごはしら,,generated,,ごはしら
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,6,六,六柱,ろっぱしら,,generated,benricho.org counter table,むはしら
@@ -724,7 +724,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1514050,舗,ほ,counter for foldable things such as maps; etc.,8,八,八舗,はっぽ,,generated,,はっぽ
 1514050,舗,ほ,counter for foldable things such as maps; etc.,9,九,九舗,きゅうほ,,generated,,きゅうほ
 1514050,舗,ほ,counter for foldable things such as maps; etc.,10,十,十舗,じゅっぽ,,generated,,じゅっぽ
-1514050,舗,ほ,counter for foldable things such as maps; etc.,何,何,何舗,なんぼ,,generated,,なんぼ
+1514050,舗,ほ,counter for foldable things such as maps; etc.,何,何,何舗,なんぼ,,generated,Kotobank (Daijisen) 舗 gives ぽ as the only changed form,なんぽ
 1514300,歩,ほ,counter for steps,1,一,一歩,いっぽ,いっぽ,jmdict_match,,いっぽ
 1514300,歩,ほ,counter for steps,2,二,二歩,にほ,にふ,jmdict_mismatch,jmdict has: にふ; generated: にほ; JMdict にふ is shogi term; にほ for step counter,にほ
 1514300,歩,ほ,counter for steps,3,三,三歩,さんぼ,,generated,歩 uses p-sound,さんぽ
@@ -2432,14 +2432,14 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2664230,景,けい,counter for scenes (in a play),何,何,何景,なんけい,,generated,,なんけい
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),1,一,一幅,いちの,いっぷく/ひとはば/ひとの,jmdict_mismatch,jmdict has: いっぷく/ひとはば/ひとの; generated: いちの; wago reading for 1,ひとの
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),2,二,二幅,にの,ふたの,jmdict_mismatch,jmdict has: ふたの; generated: にの; wago reading for 2,ふたの
-2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),3,三,三幅,さんの,,generated,,さんの
+2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),3,三,三幅,さんの,,generated,Kotobank (Daijisen) 三幅,みの
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),4,四,四幅,よんの,,generated,Kotobank (Daijisen) 四幅,よの
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),5,五,五幅,ごの,,generated,Kotobank (Daijisen) 五幅布団 いつのぶとん,いつの
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),6,六,六幅,ろくの,,generated,Kotobank (Nihon Kokugo Daijiten) 幅: の follows native numerals,むの
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),7,七,七幅,ななの,,generated,,ななの
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),8,八,八幅,はちの,,generated,Kotobank (Nihon Kokugo Daijiten) 幅: の follows native numerals,やの
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),9,九,九幅,きゅうの,,generated,Kotobank (Nihon Kokugo Daijiten) 幅: の follows native numerals,ここのの
-2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),10,十,十幅,じゅうの,,generated,,じゅうの
+2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),10,十,十幅,じゅうの,,generated,Kotobank (Nihon Kokugo Daijiten) 幅: の follows native numerals,との
 2671670,幅,の,unit of measurement for cloth breadth (30-38 cm),何,何,何幅,なんの,,generated,,なんの
 2671700,幅,ふく,counter for scrolls,1,一,一幅,いっぷく,いっぷく/ひとはば/ひとの,jmdict_match,,いっぷく
 2671700,幅,ふく,counter for scrolls,2,二,二幅,にふく,ふたの,jmdict_mismatch,jmdict has: ふたの; generated: にふく; JMdict ふたの uses の reading; counter uses ふく,にふく
@@ -2694,7 +2694,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2837035,層倍,そうばい,times,9,九,九層倍,きゅうそうばい,,generated,,きゅうそうばい
 2837035,層倍,そうばい,times,10,十,十層倍,じゅっそうばい,,generated,,じゅっそうばい
 2837035,層倍,そうばい,times,何,何,何層倍,なんそうばい,,generated,,なんそうばい
-2838543,杯,はた,counter for cupfuls; bowlfuls; spoonfuls; etc.,1,一,一杯,いっぱた,いっぱい,jmdict_mismatch,jmdict has: いっぱい; generated: いっぱた; counter uses はた reading; uncertain,いっぱた
+2838543,杯,はた,counter for cupfuls; bowlfuls; spoonfuls; etc.,1,一,一杯,いっぱた,いっぱい,jmdict_mismatch,jmdict has: いっぱい; generated: いっぱた; Kotobank (Nihon Kokugo Daijiten) 一杯 (ひとはた),ひとはた
 2838543,杯,はた,counter for cupfuls; bowlfuls; spoonfuls; etc.,2,二,二杯,にはた,,generated,,にはた
 2838543,杯,はた,counter for cupfuls; bowlfuls; spoonfuls; etc.,3,三,三杯,さんばた,,generated,,さんばた
 2838543,杯,はた,counter for cupfuls; bowlfuls; spoonfuls; etc.,4,四,四杯,よんはた,,generated,,よんはた
