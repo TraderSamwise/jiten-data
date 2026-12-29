@@ -47,7 +47,7 @@ All 2,904 readings were reviewed in 7 batches of ~30 counters each, checking:
 
 ### Source check (pass 3)
 
-The first two passes relied on rules and judgement and still left wrong readings. In this pass every row was read again, and a reading was changed only where a published source supports the new one. 154 readings and 3 counter headings changed, in 165 rows across 59 counters. The source is named in the row's `notes`.
+The first two passes relied on rules and judgement and still left wrong readings. In this pass every row was read again, and a reading was changed only where a published source supports the new one. 160 readings and 3 counter headings changed, in 171 rows across 58 counters. The source is named in the row's `notes`.
 
 What was wrong:
 
@@ -56,7 +56,18 @@ What was wrong:
 - **Headings** that gave the noun's reading instead of the counter's: 俵 is ひょう, 冠 is かん, 翼 is よく
 - **Mahjong suits** 萬, 索, 筒 for 1-9 (イー, リャン, サン)
 
-Sources: JMdict; the counter tables of [benricho.org](https://www.benricho.org/kazu/kids/hatsuon.html) and [Tofugu](https://www.tofugu.com/japanese/japanese-counters-list/); Daijisen and Nihon Kokugo Daijiten on [Kotobank](https://kotobank.jp/); the [Open JTalk](https://github.com/r9y9/open_jtalk) digit rules; Wikipedia 助数詞; the Wikibooks 麻雀 tile table; and the JapanKnowledge 数え方 column. Where a source accepts two readings and the table already had one of them, the row was left as it was. A few rare counters (刎, 緡, 咫, 牌 and others) had no usable source and are unchanged, so their readings are still unconfirmed.
+Sources: JMdict; the counter tables of [benricho.org](https://www.benricho.org/kazu/kids/hatsuon.html) and [Tofugu](https://www.tofugu.com/japanese/japanese-counters-list/); Daijisen and Nihon Kokugo Daijiten on [Kotobank](https://kotobank.jp/); the [Open JTalk](https://github.com/r9y9/open_jtalk) digit rules; Wikipedia 助数詞; the Wikibooks 麻雀 tile table; the Wiktionary appendix [Japanese counters](https://en.wiktionary.org/wiki/Appendix:Japanese_counters); and the JapanKnowledge 数え方 column. Where a source accepts two readings and the table already had one of them, the row was left as it was. A few rare counters (刎, 緡, 咫, 牌 and others) had no usable source and are unchanged, so their readings are still unconfirmed.
+
+Six rows are known to be wrong and are still unchanged, because the Jiten app also looks words up by this column and the right reading would break lookups of everyday words:
+
+| Row | In the file | Should be |
+|---|---|---|
+| 三幅 (の) | さんの | みの |
+| 十幅 (の) | じゅうの | との |
+| 何舗 | なんぼ | なんぽ |
+| 三柱 | さんばしら | みはしら |
+| 一杯 (はた) | いっぱた | ひとはた |
+| 二手 (move in go or shogi) | ふたて | にて |
 
 ### CSV columns
 

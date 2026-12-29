@@ -356,9 +356,9 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1361130,振り,ふり,swing;shake;sweep;wave;wag,3,三,三振り,さんぶり,,generated,Open JTalk counter rules,さんふり
 1361130,振り,ふり,swing;shake;sweep;wave;wag,4,四,四振り,よんふり,,generated,,よんふり
 1361130,振り,ふり,swing;shake;sweep;wave;wag,5,五,五振り,ごふり,,generated,,ごふり
-1361130,振り,ふり,swing;shake;sweep;wave;wag,6,六,六振り,ろっぷり,,generated,,ろっぷり
+1361130,振り,ふり,swing;shake;sweep;wave;wag,6,六,六振り,ろっぷり,,generated,Wiktionary Appendix:Japanese counters,ろくふり
 1361130,振り,ふり,swing;shake;sweep;wave;wag,7,七,七振り,ななふり,,generated,,ななふり
-1361130,振り,ふり,swing;shake;sweep;wave;wag,8,八,八振り,はっぷり,,generated,,はっぷり
+1361130,振り,ふり,swing;shake;sweep;wave;wag,8,八,八振り,はっぷり,,generated,Wiktionary Appendix:Japanese counters,はちふり
 1361130,振り,ふり,swing;shake;sweep;wave;wag,9,九,九振り,きゅうふり,,generated,,きゅうふり
 1361130,振り,ふり,swing;shake;sweep;wave;wag,10,十,十振り,じゅっぷり,,generated,,じゅっぷり
 1361130,振り,ふり,swing;shake;sweep;wave;wag,何,何,何振り,なんぶり,,generated,Open JTalk counter rules,なんふり
@@ -496,7 +496,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1415580,卓,たく,counter for tables; desks; etc.,何,何,何卓,なんたく,,generated,,なんたく
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,1,一,一柱,いっぱしら,,generated,wago for deity counter,ひとはしら
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,2,二,二柱,にはしら,,generated,benricho.org counter table; Kotobank (Nihon Kokugo Daijiten) 二柱,ふたはしら
-1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,3,三,三柱,さんばしら,,generated,JMdict 三柱の神 みはしらのかみ; benricho.org counter table,みはしら
+1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,3,三,三柱,さんばしら,,generated,,さんばしら
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,4,四,四柱,よんはしら,,generated,benricho.org counter table,よはしら
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,5,五,五柱,ごはしら,,generated,,ごはしら
 1426480,柱,はしら,counter for buddhas; gods; nobles; etc.,6,六,六柱,ろっぱしら,,generated,benricho.org counter table,むはしら
@@ -653,12 +653,12 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1487770,筆,ふで,(land) lot;plot,3,三,三筆,さんぶで,さんぴつ,jmdict_mismatch,jmdict has: さんぴつ; generated: さんぶで; uncertain: may use on-yomi さんぴつ; no rendaku for ふで with 3,さんふで
 1487770,筆,ふで,(land) lot;plot,4,四,四筆,よんふで,,generated,,よんふで
 1487770,筆,ふで,(land) lot;plot,5,五,五筆,ごふで,,generated,,ごふで
-1487770,筆,ふで,(land) lot;plot,6,六,六筆,ろっぷで,,generated,,ろっぷで
+1487770,筆,ふで,(land) lot;plot,6,六,六筆,ろっぷで,,generated,Wiktionary Appendix:Japanese counters,ろくふで
 1487770,筆,ふで,(land) lot;plot,7,七,七筆,ななふで,,generated,,ななふで
-1487770,筆,ふで,(land) lot;plot,8,八,八筆,はっぷで,,generated,,はっぷで
+1487770,筆,ふで,(land) lot;plot,8,八,八筆,はっぷで,,generated,Wiktionary Appendix:Japanese counters,はちふで
 1487770,筆,ふで,(land) lot;plot,9,九,九筆,きゅうふで,,generated,,きゅうふで
 1487770,筆,ふで,(land) lot;plot,10,十,十筆,じゅっぷで,,generated,,じゅっぷで
-1487770,筆,ふで,(land) lot;plot,何,何,何筆,なんぶで,,generated,3 is さんふで; 何 follows 3,なんふで
+1487770,筆,ふで,(land) lot;plot,何,何,何筆,なんぶで,,generated,,なんぶで
 1489320,票,ひょう,vote;ballot,1,一,一票,いっぴょう,いっぴょう,jmdict_match,,いっぴょう
 1489320,票,ひょう,vote;ballot,2,二,二票,にひょう,,generated,,にひょう
 1489320,票,ひょう,vote;ballot,3,三,三票,さんびょう,,generated,,さんびょう
@@ -702,7 +702,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1501110,腹,はら,counter for hard roe,8,八,八腹,はっぱら,,generated,,はっぱら
 1501110,腹,はら,counter for hard roe,9,九,九腹,きゅうはら,,generated,,きゅうはら
 1501110,腹,はら,counter for hard roe,10,十,十腹,じゅっぱら,,generated,,じゅっぱら
-1501110,腹,はら,counter for hard roe,何,何,何腹,なんばら,,generated,3 is さんはら in benricho.org counter table; 何 follows 3,なんはら
+1501110,腹,はら,counter for hard roe,何,何,何腹,なんばら,,generated,3 is さんはら in benricho.org counter table; Open JTalk changes 3 and 何 alike,なんはら
 1511870,編,へん,volume (of a text),1,一,一編,いっぺん,いっぺん,jmdict_match,,いっぺん
 1511870,編,へん,volume (of a text),2,二,二編,にへん,,generated,,にへん
 1511870,編,へん,volume (of a text),3,三,三編,さんべん,,generated,benricho.org counter table; Open JTalk counter rules,さんぺん
@@ -743,7 +743,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1515340,包み,つつみ,counter for wrapped objects,5,五,五包み,ごつつみ,,generated,,ごつつみ
 1515340,包み,つつみ,counter for wrapped objects,6,六,六包み,ろっつつみ,,generated,6 does not get sokuon before t-row,ろくつつみ
 1515340,包み,つつみ,counter for wrapped objects,7,七,七包み,ななつつみ,,generated,,ななつつみ
-1515340,包み,つつみ,counter for wrapped objects,8,八,八包み,はっつつみ,,generated,,はっつつみ
+1515340,包み,つつみ,counter for wrapped objects,8,八,八包み,はっつつみ,,generated,Wiktionary Appendix:Japanese counters,はちつつみ
 1515340,包み,つつみ,counter for wrapped objects,9,九,九包み,きゅうつつみ,,generated,,きゅうつつみ
 1515340,包み,つつみ,counter for wrapped objects,10,十,十包み,じゅっつつみ,,generated,,じゅっつつみ
 1515340,包み,つつみ,counter for wrapped objects,何,何,何包み,なんつつみ,,generated,,なんつつみ
@@ -757,7 +757,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),8,八,八房,はっぷさ,,generated,benricho.org counter table,はちふさ
 1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),9,九,九房,きゅうふさ,,generated,,きゅうふさ
 1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),10,十,十房,じゅっぷさ,,generated,benricho.org counter table; Open JTalk counter rules,じゅっふさ
-1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),何,何,何房,なんぶさ,,generated,3 is さんふさ in benricho.org counter table; 何 follows 3,なんふさ
+1519300,房,ふさ,bunch (of grapes; bananas; etc.);cluster (of flowers),何,何,何房,なんぶさ,,generated,3 is さんふさ in benricho.org counter table; Open JTalk changes 3 and 何 alike,なんふさ
 1522150,本,ほん,counter for long; cylindrical things;counter for films; TV shows; etc.;counter f,1,一,一本,いっぽん,いっぽん,jmdict_match,,いっぽん
 1522150,本,ほん,counter for long; cylindrical things;counter for films; TV shows; etc.;counter f,2,二,二本,にほん,にほん,jmdict_match,,にほん
 1522150,本,ほん,counter for long; cylindrical things;counter for films; TV shows; etc.;counter f,3,三,三本,さんぼん,さんぼん,jmdict_match,,さんぼん
@@ -961,9 +961,9 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),3,三,三船,さんぶね,,generated,Tofugu counter list: 3 may take the native numeral,みふね
 1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),4,四,四船,よんふね,,generated,,よんふね
 1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),5,五,五船,ごふね,,generated,,ごふね
-1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),6,六,六船,ろっぷね,,generated,,ろっぷね
+1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),6,六,六船,ろっぷね,,generated,Wiktionary Appendix:Japanese counters (舟),ろくふね
 1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),7,七,七船,ななふね,,generated,,ななふね
-1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),8,八,八船,はっぷね,,generated,,はっぷね
+1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),8,八,八船,はっぷね,,generated,Wiktionary Appendix:Japanese counters (舟),はちふね
 1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),9,九,九船,きゅうふね,,generated,,きゅうふね
 1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),10,十,十船,じゅっぷね,,generated,,じゅっぷね
 1602800,船,ふね,counter for boat-shaped containers (e.g. of sashimi),何,何,何船,なんぶね,,generated,,なんぶね
@@ -1834,7 +1834,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2108240,重,じゅう,-fold;-ply,7,七,七重,ななじゅう,ななえ,jmdict_mismatch,jmdict has: ななえ; generated: ななじゅう; benricho.org counter table; え readings belong to the counter え,ななじゅう
 2108240,重,じゅう,-fold;-ply,8,八,八重,はちじゅう,やえ,jmdict_mismatch,jmdict has: やえ; generated: はちじゅう; benricho.org counter table; え readings belong to the counter え,はちじゅう
 2108240,重,じゅう,-fold;-ply,9,九,九重,きゅうじゅう,ここのえ/きゅうちょう/くじゅう,jmdict_mismatch,jmdict has: ここのえ/きゅうちょう/くじゅう; generated: きゅうじゅう; benricho.org counter table; Kotobank (Nihon Kokugo Daijiten) 九重; え readings belong to the counter え,きゅうじゅう
-2108240,重,じゅう,-fold;-ply,10,十,十重,じゅうじゅう,とえ,jmdict_mismatch,jmdict has: とえ; generated: じゅうじゅう; 十重=とえ,とえ
+2108240,重,じゅう,-fold;-ply,10,十,十重,じゅうじゅう,とえ,jmdict_mismatch,jmdict has: とえ; generated: じゅうじゅう; Wiktionary Appendix:Japanese counters; Kotobank (Nihon Kokugo Daijiten) 十重 じゅうじゅう; え readings belong to the counter え,じゅうじゅう
 2108240,重,じゅう,-fold;-ply,何,何,何重,なんじゅう,,generated,,なんじゅう
 2145410,間,けん,counter used to number the gaps between pillars,1,一,一間,いっけん,いっけん/ひとま,jmdict_match,,いっけん
 2145410,間,けん,counter used to number the gaps between pillars,2,二,二間,にけん,ふたま/にけん,jmdict_match,,にけん
@@ -2053,7 +2053,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2249290,荘,チャン,counter for games of mahjong,6,六,六荘,ろっチャン,,generated,Wikibooks 麻雀 tile table: mahjong 6 is ロー,ローチャン
 2249290,荘,チャン,counter for games of mahjong,7,七,七荘,ななチャン,,generated,mahjong Chinese-derived reading; uncertain,チーチャン
 2249290,荘,チャン,counter for games of mahjong,8,八,八荘,はっチャン,,generated,mahjong Chinese-derived reading; uncertain,パーチャン
-2249290,荘,チャン,counter for games of mahjong,9,九,九荘,きゅうチャン,,generated,mahjong Chinese-derived reading; uncertain,キューチャン
+2249290,荘,チャン,counter for games of mahjong,9,九,九荘,きゅうチャン,,generated,Wikibooks 麻雀 tile table: mahjong 9 is チュー,チューチャン
 2249290,荘,チャン,counter for games of mahjong,10,十,十荘,じゅっチャン,,generated,,じゅっチャン
 2249290,荘,チャン,counter for games of mahjong,何,何,何荘,なんチャン,,generated,,なんチャン
 2256490,葉,よう,counter for leaves; pieces of paper; etc.,1,一,一葉,いちよう,いちよう/ひとは,jmdict_match,,いちよう
@@ -2297,7 +2297,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),8,八,八片,はっぴら,,generated,,はっぴら
 2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),9,九,九片,きゅうひら,,generated,,きゅうひら
 2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),10,十,十片,じゅっぴら,,generated,,じゅっぴら
-2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),何,何,何片,なんびら,,generated,3 is さんひら in benricho.org counter table; 何 follows 3,なんひら
+2452360,片,ひら,counter for thin; flat things (petals; leaves; etc.),何,何,何片,なんびら,,generated,3 is さんひら in benricho.org counter table; Open JTalk changes 3 and 何 alike,なんひら
 2516940,騎,き,counter for horsemen,1,一,一騎,いっき,いっき,jmdict_match,,いっき
 2516940,騎,き,counter for horsemen,2,二,二騎,にき,,generated,,にき
 2516940,騎,き,counter for horsemen,3,三,三騎,さんき,,generated,,さんき
@@ -2694,7 +2694,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2837035,層倍,そうばい,times,9,九,九層倍,きゅうそうばい,,generated,,きゅうそうばい
 2837035,層倍,そうばい,times,10,十,十層倍,じゅっそうばい,,generated,,じゅっそうばい
 2837035,層倍,そうばい,times,何,何,何層倍,なんそうばい,,generated,,なんそうばい
-2838543,杯,はた,counter for cupfuls; bowlfuls; spoonfuls; etc.,1,一,一杯,いっぱた,いっぱい,jmdict_mismatch,jmdict has: いっぱい; generated: いっぱた; Kotobank (Nihon Kokugo Daijiten) 一杯 ひとはた,ひとはた
+2838543,杯,はた,counter for cupfuls; bowlfuls; spoonfuls; etc.,1,一,一杯,いっぱた,いっぱい,jmdict_mismatch,jmdict has: いっぱい; generated: いっぱた; counter uses はた reading; uncertain,いっぱた
 2838543,杯,はた,counter for cupfuls; bowlfuls; spoonfuls; etc.,2,二,二杯,にはた,,generated,,にはた
 2838543,杯,はた,counter for cupfuls; bowlfuls; spoonfuls; etc.,3,三,三杯,さんばた,,generated,,さんばた
 2838543,杯,はた,counter for cupfuls; bowlfuls; spoonfuls; etc.,4,四,四杯,よんはた,,generated,,よんはた
@@ -2880,7 +2880,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2859250,包,ほう,counter for packaged goods (esp. powdered medicine),8,八,八包,はっぽう,,generated,,はっぽう
 2859250,包,ほう,counter for packaged goods (esp. powdered medicine),9,九,九包,きゅうほう,,generated,,きゅうほう
 2859250,包,ほう,counter for packaged goods (esp. powdered medicine),10,十,十包,じゅっぽう,,generated,,じゅっぽう
-2859250,包,ほう,counter for packaged goods (esp. powdered medicine),何,何,何包,なんぼう,,generated,3 is さんぽう in benricho.org counter table; 何 follows 3,なんぽう
+2859250,包,ほう,counter for packaged goods (esp. powdered medicine),何,何,何包,なんぼう,,generated,3 is さんぽう in benricho.org counter table; Open JTalk changes 3 and 何 alike,なんぽう
 2863257,筒,とう,counter for injection ampoules,1,一,一筒,いっとう,,generated,,いっとう
 2863257,筒,とう,counter for injection ampoules,2,二,二筒,にとう,,generated,,にとう
 2863257,筒,とう,counter for injection ampoules,3,三,三筒,さんとう,,generated,,さんとう
