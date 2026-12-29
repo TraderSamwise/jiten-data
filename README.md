@@ -7,7 +7,7 @@ Pre-built dictionary assets for the Jiten app.
 - **dictionary.db** — download from [Releases](https://github.com/TraderSamwise/jiten-data/releases)
 - **[jlpt-words.csv](jlpt-words.csv)** — JLPT word classifications for all 22,575 common JMdict entries (Waller + audit + frequency). See [jlpt-words-README.md](jlpt-words-README.md) for methodology.
 - **jlpt-audit-\*.csv** — audit override records with per-word reasoning. These are the provenance trail for corrections to Waller's JLPT classifications.
-- **[counter-readings.csv](counter-readings.csv)** — verified counter word readings for 279 Japanese counters and the numbers 1–10 and 何, 3,068 readings. See methodology below.
+- **[counter-readings.csv](counter-readings.csv)** — verified counter word readings for 279 Japanese counters and the numbers 1–10 and 何, 3,065 readings. See methodology below.
 - **[noun-counter-mappings.csv](noun-counter-mappings.csv)** — maps 1,015 common Waller-set nouns to their appropriate counters (1,091 mappings across 88 counters). See methodology below.
 
 ## License
@@ -62,13 +62,21 @@ One row is known to be wrong and is still unchanged. 二手 as a move in go or s
 
 ### Added counters
 
-JMdict tags some of the commonest counters as plain nouns or suffixes, not as "ctr", so the extraction missed them. Fifteen were added by hand: 円, 曲, 月 (がつ), 行 (ぎょう), 字, 時間, 週, 週間, 世紀, 秒, 分, 文字, 割, 時 and 番.
+JMdict tags some of the commonest counters as plain nouns or suffixes, not as "ctr", so the extraction missed them. Fifteen were added by hand: 円, 曲, 月 (がつ), 行 (ぎょう), 字, 時間, 種 (しゅ), 週, 週間, 世紀, 袋 (ふくろ), 秒, 文字, 割 and 時.
 
 - Every reading has a published source. It is JMdict where `jmdict_readings` contains the reading, and is named in `notes` otherwise.
-- Where two readings are normal, the row follows the rest of the table: 七 is なな (七時間 is ななじかん), 四番 is よんばん and 十分 is じゅっぷん. 四円 is よえん, as benricho.org and Open JTalk have it; Wiktionary has よんえん.
+- Where two readings are normal, the row follows the rest of the table: 七 is なな (七時間 is ななじかん), and 十袋 is じゅっぷくろ. 四円 is よえん, as benricho.org and Open JTalk have it; Wiktionary has よんえん.
+- For 袋, benricho.org lists two readings each for 三, 六 and 八. The rows have the plain ones, さんふくろ, ろくふくろ and はちふくろ; Wiktionary has みふくろ, ろっぷくろ and はっぷくろ.
 - 三文字 is さんもじ, as in Japanese Wikipedia. The Wiktionary appendix has みもじ.
 - 月 uses the JMdict number of つき, because JMdict has no entry for がつ.
-- 十文字 is left out. As a word it is じゅうもんじ, a cross, and the Jiten app would show じゅうもじ over it.
+- Four single rows are left out because the Jiten app looks words up by this table too. 十文字 as a word is じゅうもんじ, a cross, and would get じゅうもじ. 九時 くじ would answer a tap on くじら (whale) and もくじ (table of contents). 十時 and 十字, both じゅうじ, would answer one on じゅうじか (cross). Nothing is lost for 九時, 十時 and 十字: JMdict has them, and the app shows the same reading from there.
+- **分 (minutes) and 番 are left out.** The Jiten app also finds words by this table, and a row for 7分 or 3番 would win over the longer word around it: 7分丈 (three-quarter length), 3分割 (a split in three), 番組 (a programme) in 3番組, 番地 (a house number) in 3番地. The cost is that the app shows no counter furigana for minutes.
+
+### Which reading comes first
+
+Some spellings belong to two counters: 二度 is にど with 度 (ど) and ふたたび with 度 (たび). The Jiten app shows the first row in the file for a spelling, so the everyday counter has to stand first. The file is in two parts, each in the order of `counter_id`, with one exception for this: 度 (たび) stands after 度 (ど). For 種, 袋 and 行 the everyday counter, しゅ, ふくろ and ぎょう, comes first by its number already.
+
+For the same reason four rows now have the reading that the sources list first, where the table had a rarer or an unsourced one: 一箱 ひとはこ, 二箱 ふたはこ, 三階 さんがい and 七人 しちにん. The last is an exception to 七 as なな; ななにん is right as well.
 
 ### CSV columns
 

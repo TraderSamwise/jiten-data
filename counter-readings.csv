@@ -78,7 +78,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1199330,回,かい,counter for occurrences,何,何,何回,なんかい,なんかい,jmdict_match,,なんかい
 1203020,階,かい,counter for storeys and floors of a building,1,一,一階,いっかい,いっかい,jmdict_match,,いっかい
 1203020,階,かい,counter for storeys and floors of a building,2,二,二階,にかい,にかい,jmdict_match,,にかい
-1203020,階,かい,counter for storeys and floors of a building,3,三,三階,さんかい,さんがい/さんかい,jmdict_match,,さんかい
+1203020,階,かい,counter for storeys and floors of a building,3,三,三階,さんかい,さんがい/さんかい,jmdict_match,JMdict lists さんがい first; benricho.org counter table,さんがい
 1203020,階,かい,counter for storeys and floors of a building,4,四,四階,よんかい,,generated,,よんかい
 1203020,階,かい,counter for storeys and floors of a building,5,五,五階,ごかい,,generated,,ごかい
 1203020,階,かい,counter for storeys and floors of a building,6,六,六階,ろっかい,,generated,,ろっかい
@@ -371,7 +371,6 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1315130,字,じ,character (esp. kanji); letter,7,七,七字,ななじ,,generated,Wiktionary appendix Japanese counters,ななじ
 1315130,字,じ,character (esp. kanji); letter,8,八,八字,はちじ,,generated,Wiktionary appendix Japanese counters,はちじ
 1315130,字,じ,character (esp. kanji); letter,9,九,九字,きゅうじ,くじ,jmdict_mismatch,jmdict has: くじ; generated: きゅうじ; Wiktionary appendix Japanese counters,きゅうじ
-1315130,字,じ,character (esp. kanji); letter,10,十,十字,じゅうじ,じゅうじ,jmdict_match,,じゅうじ
 1315130,字,じ,character (esp. kanji); letter,何,何,何字,なんじ,,generated,Kotobank (Daijisen) 何: なん before what is counted,なんじ
 1315920,時間,じかん,hours (period of),1,一,一時間,いちじかん,いちじかん,jmdict_match,,いちじかん
 1315920,時間,じかん,hours (period of),2,二,二時間,にじかん,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,にじかん
@@ -395,6 +394,17 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1327190,手,て,move (in go; shogi; etc.),9,九,九手,きゅうて,,generated,,きゅうて
 1327190,手,て,move (in go; shogi; etc.),10,十,十手,じゅって,じって/じってい,jmdict_mismatch,jmdict has: じって/じってい; generated: じゅって; modern standard; じって is traditional,じゅって
 1327190,手,て,move (in go; shogi; etc.),何,何,何手,なんて,,generated,,なんて
+1328810,種,しゅ,kind; type; variety,1,一,一種,いっしゅ,いっしゅ,jmdict_match,,いっしゅ
+1328810,種,しゅ,kind; type; variety,2,二,二種,にしゅ,にしゅ,jmdict_match,,にしゅ
+1328810,種,しゅ,kind; type; variety,3,三,三種,さんしゅ,さんしゅ,jmdict_match,,さんしゅ
+1328810,種,しゅ,kind; type; variety,4,四,四種,よんしゅ,よんしゅ/ししゅ,jmdict_match,,よんしゅ
+1328810,種,しゅ,kind; type; variety,5,五,五種,ごしゅ,,generated,Wiktionary appendix Japanese counters; Open JTalk counter rules,ごしゅ
+1328810,種,しゅ,kind; type; variety,6,六,六種,ろっしゅ,ろくしゅ,jmdict_mismatch,jmdict has: ろくしゅ; generated: ろっしゅ,ろくしゅ
+1328810,種,しゅ,kind; type; variety,7,七,七種,ななしゅ,ななくさ,jmdict_mismatch,jmdict has: ななくさ; generated: ななしゅ; Wiktionary appendix Japanese counters and Open JTalk counter rules,ななしゅ
+1328810,種,しゅ,kind; type; variety,8,八,八種,はっしゅ,,generated,Wiktionary appendix Japanese counters; Open JTalk counter rules,はっしゅ
+1328810,種,しゅ,kind; type; variety,9,九,九種,きゅうしゅ,,generated,Wiktionary appendix Japanese counters; Open JTalk counter rules,きゅうしゅ
+1328810,種,しゅ,kind; type; variety,10,十,十種,じゅっしゅ,,generated,Wiktionary appendix Japanese counters; Open JTalk counter rules,じゅっしゅ
+1328810,種,しゅ,kind; type; variety,何,何,何種,なんしゅ,なんしゅ/なにしゅ,jmdict_match,,なんしゅ
 1328890,種類,しゅるい,counter for kinds; species; etc.,1,一,一種類,いっしゅるい,,generated,,いっしゅるい
 1328890,種類,しゅるい,counter for kinds; species; etc.,2,二,二種類,にしゅるい,,generated,,にしゅるい
 1328890,種類,しゅるい,counter for kinds; species; etc.,3,三,三種類,さんしゅるい,,generated,,さんしゅるい
@@ -560,6 +570,17 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1409810,対,つい,counter for items that come in pairs,9,九,九対,きゅうつい,,generated,,きゅうつい
 1409810,対,つい,counter for items that come in pairs,10,十,十対,じゅっつい,,generated,,じゅっつい
 1409810,対,つい,counter for items that come in pairs,何,何,何対,なんつい,,generated,,なんつい
+1411070,袋,ふくろ,bag; sack; pouch,1,一,一袋,いっぷくろ,ひとふくろ,jmdict_mismatch,jmdict has: ひとふくろ; generated: いっぷくろ,ひとふくろ
+1411070,袋,ふくろ,bag; sack; pouch,2,二,二袋,にふくろ,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,ふたふくろ
+1411070,袋,ふくろ,bag; sack; pouch,3,三,三袋,さんぶくろ,,generated,benricho.org counter table; Open JTalk counter rules,さんふくろ
+1411070,袋,ふくろ,bag; sack; pouch,4,四,四袋,よんふくろ,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,よんふくろ
+1411070,袋,ふくろ,bag; sack; pouch,5,五,五袋,ごふくろ,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,ごふくろ
+1411070,袋,ふくろ,bag; sack; pouch,6,六,六袋,ろっぷくろ,,generated,benricho.org counter table; Open JTalk counter rules,ろくふくろ
+1411070,袋,ふくろ,bag; sack; pouch,7,七,七袋,ななふくろ,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,ななふくろ
+1411070,袋,ふくろ,bag; sack; pouch,8,八,八袋,はっぷくろ,,generated,benricho.org counter table; Open JTalk counter rules,はちふくろ
+1411070,袋,ふくろ,bag; sack; pouch,9,九,九袋,きゅうふくろ,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,きゅうふくろ
+1411070,袋,ふくろ,bag; sack; pouch,10,十,十袋,じゅっぷくろ,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,じゅっぷくろ
+1411070,袋,ふくろ,bag; sack; pouch,何,何,何袋,なんぶくろ,,generated,Kotobank (Daijisen) 何: なん before what is counted,なんふくろ
 1412560,台,だい,counter for machines and vehicles,1,一,一台,いちだい,いちだい,jmdict_match,,いちだい
 1412560,台,だい,counter for machines and vehicles,2,二,二台,にだい,,generated,,にだい
 1412560,台,だい,counter for machines and vehicles,3,三,三台,さんだい,,generated,,さんだい
@@ -648,17 +669,6 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1441390,点,てん,counter for points; marks; goals; etc.,9,九,九点,きゅうてん,,generated,,きゅうてん
 1441390,点,てん,counter for points; marks; goals; etc.,10,十,十点,じゅってん,,generated,,じゅってん
 1441390,点,てん,counter for points; marks; goals; etc.,何,何,何点,なんてん,なんてん,jmdict_match,,なんてん
-1445150,度,たび,time (three times; each time; etc.);times,1,一,一度,いったび,いちど/ひとたび,jmdict_mismatch,jmdict has: いちど/ひとたび; generated: いったび; wago reading for 1,ひとたび
-1445150,度,たび,time (three times; each time; etc.);times,2,二,二度,にたび,ふたたび/にど,jmdict_mismatch,jmdict has: ふたたび/にど; generated: にたび; wago reading for 2,ふたたび
-1445150,度,たび,time (three times; each time; etc.);times,3,三,三度,さんたび,さんど/みたび,jmdict_mismatch,jmdict has: さんど/みたび; generated: さんたび; wago reading for 3,みたび
-1445150,度,たび,time (three times; each time; etc.);times,4,四,四度,よんたび,よんど,jmdict_mismatch,jmdict has: よんど; generated: よんたび; uncertain: 度(たび) uncommon beyond 3,よたび
-1445150,度,たび,time (three times; each time; etc.);times,5,五,五度,ごたび,ごど,jmdict_mismatch,jmdict has: ごど; generated: ごたび; wago counter uses いつ for 5,いつたび
-1445150,度,たび,time (three times; each time; etc.);times,6,六,六度,ろったび,,generated,uncertain: wago reading for 度(たび); uncommon beyond 3,むたび
-1445150,度,たび,time (three times; each time; etc.);times,7,七,七度,ななたび,ななたび/しちど,jmdict_match,,ななたび
-1445150,度,たび,time (three times; each time; etc.);times,8,八,八度,はったび,,generated,uncertain: wago reading for 度(たび); uncommon beyond 3,やたび
-1445150,度,たび,time (three times; each time; etc.);times,9,九,九度,きゅうたび,,generated,uncertain: wago reading for 度(たび); uncommon beyond 3,ここのたび
-1445150,度,たび,time (three times; each time; etc.);times,10,十,十度,じゅったび,,generated,uncertain: wago reading for 度(たび); uncommon beyond 3,とたび
-1445150,度,たび,time (three times; each time; etc.);times,何,何,何度,なんたび,なんど,jmdict_mismatch,jmdict has: なんど; generated: なんたび; uncertain: 度(たび) uncommon for 何,なんたび
 1445160,度,ど,counter for occurrences,1,一,一度,いちど,いちど/ひとたび,jmdict_match,,いちど
 1445160,度,ど,counter for occurrences,2,二,二度,にど,ふたたび/にど,jmdict_match,,にど
 1445160,度,ど,counter for occurrences,3,三,三度,さんど,さんど/みたび,jmdict_match,,さんど
@@ -670,6 +680,17 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1445160,度,ど,counter for occurrences,9,九,九度,きゅうど,,generated,,きゅうど
 1445160,度,ど,counter for occurrences,10,十,十度,じゅうど,,generated,,じゅうど
 1445160,度,ど,counter for occurrences,何,何,何度,なんど,なんど,jmdict_match,,なんど
+1445150,度,たび,time (three times; each time; etc.);times,1,一,一度,いったび,いちど/ひとたび,jmdict_mismatch,jmdict has: いちど/ひとたび; generated: いったび; wago reading for 1,ひとたび
+1445150,度,たび,time (three times; each time; etc.);times,2,二,二度,にたび,ふたたび/にど,jmdict_mismatch,jmdict has: ふたたび/にど; generated: にたび; wago reading for 2,ふたたび
+1445150,度,たび,time (three times; each time; etc.);times,3,三,三度,さんたび,さんど/みたび,jmdict_mismatch,jmdict has: さんど/みたび; generated: さんたび; wago reading for 3,みたび
+1445150,度,たび,time (three times; each time; etc.);times,4,四,四度,よんたび,よんど,jmdict_mismatch,jmdict has: よんど; generated: よんたび; uncertain: 度(たび) uncommon beyond 3,よたび
+1445150,度,たび,time (three times; each time; etc.);times,5,五,五度,ごたび,ごど,jmdict_mismatch,jmdict has: ごど; generated: ごたび; wago counter uses いつ for 5,いつたび
+1445150,度,たび,time (three times; each time; etc.);times,6,六,六度,ろったび,,generated,uncertain: wago reading for 度(たび); uncommon beyond 3,むたび
+1445150,度,たび,time (three times; each time; etc.);times,7,七,七度,ななたび,ななたび/しちど,jmdict_match,,ななたび
+1445150,度,たび,time (three times; each time; etc.);times,8,八,八度,はったび,,generated,uncertain: wago reading for 度(たび); uncommon beyond 3,やたび
+1445150,度,たび,time (three times; each time; etc.);times,9,九,九度,きゅうたび,,generated,uncertain: wago reading for 度(たび); uncommon beyond 3,ここのたび
+1445150,度,たび,time (three times; each time; etc.);times,10,十,十度,じゅったび,,generated,uncertain: wago reading for 度(たび); uncommon beyond 3,とたび
+1445150,度,たび,time (three times; each time; etc.);times,何,何,何度,なんたび,なんど,jmdict_mismatch,jmdict has: なんど; generated: なんたび; uncertain: 度(たび) uncommon for 何,なんたび
 1448350,棟,むね,counter for buildings; apartments; etc.,1,一,一棟,いちむね,ひとむね,jmdict_mismatch,jmdict has: ひとむね; generated: いちむね; wago reading for 1,ひとむね
 1448350,棟,むね,counter for buildings; apartments; etc.,2,二,二棟,にむね,,generated,benricho.org counter table; Kotobank (Nihon Kokugo Daijiten) 二棟,ふたむね
 1448350,棟,むね,counter for buildings; apartments; etc.,3,三,三棟,さんむね,,generated,,さんむね
@@ -813,17 +834,6 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1501110,腹,はら,counter for hard roe,9,九,九腹,きゅうはら,,generated,,きゅうはら
 1501110,腹,はら,counter for hard roe,10,十,十腹,じゅっぱら,,generated,,じゅっぱら
 1501110,腹,はら,counter for hard roe,何,何,何腹,なんばら,,generated,3 is さんはら in benricho.org counter table; Open JTalk changes 3 and 何 alike,なんはら
-1502840,分,ふん,minute (unit of time),1,一,一分,いっぷん,いちぶ/いちぶん/いっぷん,jmdict_match,,いっぷん
-1502840,分,ふん,minute (unit of time),2,二,二分,にふん,にぶん/にふん,jmdict_match,,にふん
-1502840,分,ふん,minute (unit of time),3,三,三分,さんぶん,さんぶん/さんぷん,jmdict_match,generated: さんぶん; さんぷん is the counter,さんぷん
-1502840,分,ふん,minute (unit of time),4,四,四分,よんふん,しぶん/よんぷん,jmdict_mismatch,jmdict has: しぶん/よんぷん; generated: よんふん; よんぷん is the counter,よんぷん
-1502840,分,ふん,minute (unit of time),5,五,五分,ごふん,ごぶ/ごぶん/ごふん,jmdict_match,,ごふん
-1502840,分,ふん,minute (unit of time),6,六,六分,ろっぷん,ろっぷん,jmdict_match,,ろっぷん
-1502840,分,ふん,minute (unit of time),7,七,七分,ななふん,しちぶん/しちぶ/ななふん,jmdict_match,,ななふん
-1502840,分,ふん,minute (unit of time),8,八,八分,はっぷん,はっぷん/はちぶ,jmdict_match,,はっぷん
-1502840,分,ふん,minute (unit of time),9,九,九分,きゅうふん,くぶ/きゅうふん,jmdict_match,,きゅうふん
-1502840,分,ふん,minute (unit of time),10,十,十分,じゅっぷん,じっぷん/じゅっぷん/じゅうぶん,jmdict_match,,じゅっぷん
-1502840,分,ふん,minute (unit of time),何,何,何分,なんぶん,なにぶん/なんぷん,jmdict_mismatch,jmdict has: なにぶん/なんぷん; generated: なんぶん; なんぷん is the counter,なんぷん
 1505390,文字,もじ,letter (of an alphabet); character,1,一,一文字,いちもじ,いちもんじ/ひともじ,jmdict_mismatch,jmdict has: いちもんじ/ひともじ; generated: いちもじ; ひともじ is the counter,ひともじ
 1505390,文字,もじ,letter (of an alphabet); character,2,二,二文字,にもじ,ふたもじ,jmdict_mismatch,jmdict has: ふたもじ; generated: にもじ,ふたもじ
 1505390,文字,もじ,letter (of an alphabet); character,3,三,三文字,さんもじ,,generated,Japanese Wikipedia 三文字; the Wiktionary appendix has み,さんもじ
@@ -1054,8 +1064,8 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 1584800,門,もん,counter for cannons,9,九,九門,きゅうもん,,generated,,きゅうもん
 1584800,門,もん,counter for cannons,10,十,十門,じゅうもん,,generated,,じゅうもん
 1584800,門,もん,counter for cannons,何,何,何門,なんもん,,generated,,なんもん
-1585650,箱,はこ,counter for boxes (or boxed objects),1,一,一箱,いっぱこ,ひとはこ/いっぱこ,jmdict_match,,いっぱこ
-1585650,箱,はこ,counter for boxes (or boxed objects),2,二,二箱,にはこ,,generated,,にはこ
+1585650,箱,はこ,counter for boxes (or boxed objects),1,一,一箱,いっぱこ,ひとはこ/いっぱこ,jmdict_match,JMdict lists ひとはこ first; benricho.org counter table,ひとはこ
+1585650,箱,はこ,counter for boxes (or boxed objects),2,二,二箱,にはこ,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,ふたはこ
 1585650,箱,はこ,counter for boxes (or boxed objects),3,三,三箱,さんばこ,さんはこ/さんぱこ/みはこ/さんばこ,jmdict_match,,さんばこ
 1585650,箱,はこ,counter for boxes (or boxed objects),4,四,四箱,よんはこ,,generated,,よんはこ
 1585650,箱,はこ,counter for boxes (or boxed objects),5,五,五箱,ごはこ,,generated,,ごはこ
@@ -1238,20 +1248,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2020680,時,じ,hour; o'clock,6,六,六時,ろくじ,ろくじ,jmdict_match,,ろくじ
 2020680,時,じ,hour; o'clock,7,七,七時,ななじ,しちじ,jmdict_mismatch,jmdict has: しちじ; generated: ななじ,しちじ
 2020680,時,じ,hour; o'clock,8,八,八時,はちじ,はちじ,jmdict_match,,はちじ
-2020680,時,じ,hour; o'clock,9,九,九時,きゅうじ,くじ,jmdict_mismatch,jmdict has: くじ; generated: きゅうじ,くじ
-2020680,時,じ,hour; o'clock,10,十,十時,じゅうじ,じゅうじ,jmdict_match,,じゅうじ
 2020680,時,じ,hour; o'clock,何,何,何時,なんじ,いつ/なんじ/なんどき,jmdict_match,,なんじ
-2022640,番,ばん,number (in a series),1,一,一番,いちばん,いちばん/ひとつがい,jmdict_match,,いちばん
-2022640,番,ばん,number (in a series),2,二,二番,にばん,にばん,jmdict_match,,にばん
-2022640,番,ばん,number (in a series),3,三,三番,さんばん,さんばん,jmdict_match,,さんばん
-2022640,番,ばん,number (in a series),4,四,四番,よんばん,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,よんばん
-2022640,番,ばん,number (in a series),5,五,五番,ごばん,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,ごばん
-2022640,番,ばん,number (in a series),6,六,六番,ろくばん,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,ろくばん
-2022640,番,ばん,number (in a series),7,七,七番,ななばん,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,ななばん
-2022640,番,ばん,number (in a series),8,八,八番,はちばん,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,はちばん
-2022640,番,ばん,number (in a series),9,九,九番,きゅうばん,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,きゅうばん
-2022640,番,ばん,number (in a series),10,十,十番,じゅうばん,,generated,benricho.org counter table; Wiktionary appendix Japanese counters,じゅうばん
-2022640,番,ばん,number (in a series),何,何,何番,なんばん,なんばん,jmdict_match,,なんばん
 2037700,機,き,counter for aircraft,1,一,一機,いっき,いっき,jmdict_match,,いっき
 2037700,機,き,counter for aircraft,2,二,二機,にき,,generated,,にき
 2037700,機,き,counter for aircraft,3,三,三機,さんき,,generated,,さんき
@@ -1335,7 +1332,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2149890,人,にん,counter for people,4,四,四人,よんにん,よにん/よったり/よたり,jmdict_mismatch,jmdict has: よにん/よったり/よたり; generated: よんにん; 四人=よにん standard,よにん
 2149890,人,にん,counter for people,5,五,五人,ごにん,ごにん,jmdict_match,,ごにん
 2149890,人,にん,counter for people,6,六,六人,ろくにん,ろくにん,jmdict_match,,ろくにん
-2149890,人,にん,counter for people,7,七,七人,ななにん,しちにん/ななにん,jmdict_match,,ななにん
+2149890,人,にん,counter for people,7,七,七人,ななにん,しちにん/ななにん,jmdict_match,JMdict and the benricho.org counter table list しちにん first,しちにん
 2149890,人,にん,counter for people,8,八,八人,はちにん,はちにん,jmdict_match,,はちにん
 2149890,人,にん,counter for people,9,九,九人,きゅうにん,きゅうにん/くにん,jmdict_match,,きゅうにん
 2149890,人,にん,counter for people,10,十,十人,じゅうにん,じゅうにん,jmdict_match,,じゅうにん
