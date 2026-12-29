@@ -1248,6 +1248,7 @@ counter_id,counter_kanji,counter_reading,counter_gloss,number,number_kanji,combi
 2020680,時,じ,hour; o'clock,6,六,六時,ろくじ,ろくじ,jmdict_match,,ろくじ
 2020680,時,じ,hour; o'clock,7,七,七時,ななじ,しちじ,jmdict_mismatch,jmdict has: しちじ; generated: ななじ,しちじ
 2020680,時,じ,hour; o'clock,8,八,八時,はちじ,はちじ,jmdict_match,,はちじ
+2020680,時,じ,hour; o'clock,9,九,九時,きゅうじ,くじ,jmdict_mismatch,jmdict has: くじ; generated: きゅうじ,くじ
 2020680,時,じ,hour; o'clock,何,何,何時,なんじ,いつ/なんじ/なんどき,jmdict_match,,なんじ
 2037700,機,き,counter for aircraft,1,一,一機,いっき,いっき,jmdict_match,,いっき
 2037700,機,き,counter for aircraft,2,二,二機,にき,,generated,,にき

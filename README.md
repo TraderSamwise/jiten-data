@@ -7,7 +7,7 @@ Pre-built dictionary assets for the Jiten app.
 - **dictionary.db** — download from [Releases](https://github.com/TraderSamwise/jiten-data/releases)
 - **[jlpt-words.csv](jlpt-words.csv)** — JLPT word classifications for all 22,575 common JMdict entries (Waller + audit + frequency). See [jlpt-words-README.md](jlpt-words-README.md) for methodology.
 - **jlpt-audit-\*.csv** — audit override records with per-word reasoning. These are the provenance trail for corrections to Waller's JLPT classifications.
-- **[counter-readings.csv](counter-readings.csv)** — verified counter word readings for 279 Japanese counters and the numbers 1–10 and 何, 3,065 readings. See methodology below.
+- **[counter-readings.csv](counter-readings.csv)** — verified counter word readings for 279 Japanese counters and the numbers 1–10 and 何, 3,066 readings. See methodology below.
 - **[noun-counter-mappings.csv](noun-counter-mappings.csv)** — maps 1,015 common Waller-set nouns to their appropriate counters (1,091 mappings across 88 counters). See methodology below.
 
 ## License
@@ -69,7 +69,7 @@ JMdict tags some of the commonest counters as plain nouns or suffixes, not as "c
 - For 袋, benricho.org lists two readings each for 三, 六 and 八. The rows have the plain ones, さんふくろ, ろくふくろ and はちふくろ; Wiktionary has みふくろ, ろっぷくろ and はっぷくろ.
 - 三文字 is さんもじ, as in Japanese Wikipedia. The Wiktionary appendix has みもじ.
 - 月 uses the JMdict number of つき, because JMdict has no entry for がつ.
-- Four single rows are left out because the Jiten app looks words up by this table too. 十文字 as a word is じゅうもんじ, a cross, and would get じゅうもじ. 九時 くじ would answer a tap on くじら (whale) and もくじ (table of contents). 十時 and 十字, both じゅうじ, would answer one on じゅうじか (cross). Nothing is lost for 九時, 十時 and 十字: JMdict has them, and the app shows the same reading from there.
+- Three single rows are left out, so 時, 字 and 文字 have no 十 here, and a list of these counters shows a gap there. The Jiten app looks words up by this table too. 十時 and 十字, both じゅうじ, would answer a tap on じゅうじか (cross), じゅうじろ (crossroads) and じゅうじつ (fulfilment) written in kana. 十文字 as a word is じゅうもんじ, a cross, and would get じゅうもじ. The app still shows furigana for 十時 and 十字, from JMdict.
 - **分 (minutes) and 番 are left out.** The Jiten app also finds words by this table, and a row for 7分 or 3番 would win over the longer word around it: 7分丈 (three-quarter length), 3分割 (a split in three), 番組 (a programme) in 3番組, 番地 (a house number) in 3番地. The cost is that the app shows no counter furigana for minutes.
 
 ### Which reading comes first
