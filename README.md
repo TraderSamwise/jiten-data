@@ -5,8 +5,8 @@ Pre-built dictionary assets for the Jiten app.
 ## Downloads
 
 - **dictionary.db** — download from [Releases](https://github.com/TraderSamwise/jiten-data/releases)
-- **[jlpt-words.csv](jlpt-words.csv)** — JLPT word classifications for all 22,575 common JMdict entries (Waller + audit + frequency). The frequency is that of the word's own reading where the source has one: 石 いし "stone" and 石 こく, an old unit of volume, are ranked apart. See [jlpt-words-README.md](jlpt-words-README.md) for methodology.
-- **jlpt-audit-\*.csv** — audit override records with per-word reasoning. These are the provenance trail for corrections to Waller's JLPT classifications. `jlpt-audit-reading.csv` holds the words that had been judged or counted as another word with the same spelling.
+- **[jlpt-words.csv](jlpt-words.csv)** — JLPT word classifications for all 22,575 common JMdict entries and 15 more (Waller + audit + frequency). The frequency is that of the word's own reading where the source has one: 石 いし "stone" and 石 こく, an old unit of volume, are ranked apart. See [jlpt-words-README.md](jlpt-words-README.md) for methodology.
+- **jlpt-audit-\*.csv** — audit override records with per-word reasoning. These are the provenance trail for corrections to Waller's JLPT classifications. `jlpt-audit-reading.csv` holds the words that had been judged or counted as another word with the same spelling, `jlpt-audit-frequency.csv` those whose level had come from frequency, `jlpt-audit-greetings.csv` the greetings.
 - **[counter-readings.csv](counter-readings.csv)** — verified counter word readings for 279 Japanese counters and the numbers 1–10 and 何, 3,066 readings. See methodology below.
 - **[noun-counter-mappings.csv](noun-counter-mappings.csv)** — maps 1,015 common Waller-set nouns to their appropriate counters (1,091 mappings across 88 counters). See methodology below.
 
